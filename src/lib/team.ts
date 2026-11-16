@@ -345,8 +345,8 @@ export const teamByDivision: TeamDivision[] = [
         },
       },
       {
-        slug: 'moon-sehee',
-        name: 'Moon Sehee',
+        slug: 'sehee-moon',
+        name: 'Sehee Moon',
         koName: '문세희',
         title: { ko: '매니저, Batch Team', en: 'Manager, Batch Team' },
         entity: 'korea',
