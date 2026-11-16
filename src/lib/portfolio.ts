@@ -170,7 +170,6 @@ const koreaCore: PortfolioCompany[] = [
     country: 'KR',
     logoFile: 'sparkplus.png',
     stage: 'Series C+',
-    featured: true,
   },
   {
     slug: 'wanted',
@@ -2248,6 +2247,7 @@ const scrapedCompanies: PortfolioCompany[] = [
     entity: 'korea',
     country: 'KR',
     logoFile: 'bitbyte.jpg',
+    featured: true,
   },
   {
     slug: 'featuring',

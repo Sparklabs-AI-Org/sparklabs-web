@@ -12,9 +12,9 @@ export default async function ProgramsLayout({
   const t = await getTranslations({ locale, namespace: 'programs' });
 
   const items = [
+    { href: '/programs/spark-claw', label: t('sparkClaw') },
     { href: '/programs/batch', label: t('batch') },
     { href: '/programs/partnership', label: t('partnership') },
-    { href: '/programs/spark-claw', label: t('sparkClaw') },
     { href: '/programs/global', label: t('global') },
   ];
 

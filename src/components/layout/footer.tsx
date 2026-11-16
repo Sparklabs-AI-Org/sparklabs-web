@@ -75,8 +75,8 @@ export async function Footer({ locale }: { locale: string }) {
         <nav aria-label="Program" className="text-sm">
           <h4 className={colHeading}>Program</h4>
           <ul className="space-y-2.5">
-            <li><Link href="/programs/batch" className={colLink}>{tPrograms('batch')}</Link></li>
             <li><Link href="/programs/spark-claw" className={colLink}>{tPrograms('sparkClaw')}</Link></li>
+            <li><Link href="/programs/batch" className={colLink}>{tPrograms('batch')}</Link></li>
             <li><Link href="/programs/partnership" className={colLink}>{tPrograms('partnership')}</Link></li>
             <li><Link href="/apply" className={colLink}>{tNav('apply')}</Link></li>
           </ul>

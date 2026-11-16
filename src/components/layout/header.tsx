@@ -35,9 +35,9 @@ export async function Header({ locale }: { locale: string }) {
       href: '/programs',
       label: tNav('programs'),
       children: [
+        { href: '/programs/spark-claw', label: tPrograms('sparkClaw') },
         { href: '/programs/batch', label: tPrograms('batch') },
         { href: '/programs/partnership', label: tPrograms('partnership') },
-        { href: '/programs/spark-claw', label: tPrograms('sparkClaw') },
         { href: '/programs/global', label: tPrograms('global') },
       ],
     },

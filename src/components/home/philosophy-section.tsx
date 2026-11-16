@@ -25,7 +25,7 @@ export async function PhilosophySection() {
         </Reveal>
         <Reveal
           as="p"
-          className="mt-6 max-w-[860px] font-display text-[clamp(24px,3.4vw,42px)] font-semibold leading-[1.3] tracking-[-0.03em] md:mx-auto md:mt-7"
+          className="mt-6 max-w-[860px] font-display text-[clamp(24px,3.4vw,42px)] font-semibold leading-[1.3] tracking-[-0.03em] [text-wrap:balance] md:mx-auto md:mt-7"
         >
           {t('statement')}{' '}
           <span className="font-normal text-muted md:block">

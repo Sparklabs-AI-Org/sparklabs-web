@@ -259,7 +259,7 @@ export const venturePartners: TeamMember[] = [
 ];
 
 // ---------------------------------------------------------------------------
-// Full Team by Division (25 people, SparkLabs Korea organization)
+// Full Team by Division (SparkLabs Korea organization; synced with sparklabs.co.kr 2026-11-16)
 // ---------------------------------------------------------------------------
 export const teamByDivision: TeamDivision[] = [
   {
@@ -344,6 +344,17 @@ export const teamByDivision: TeamDivision[] = [
           en: 'Supports the SparkLabs batch program from founder selection to demo day. Previously Project Manager at Baycams and Community Manager at SparkPlus.',
         },
       },
+      {
+        slug: 'moon-sehee',
+        name: 'Moon Sehee',
+        koName: '문세희',
+        title: { ko: '매니저, Batch Team', en: 'Manager, Batch Team' },
+        entity: 'korea',
+        bio: {
+          ko: '스파크랩 배치팀에서 액셀러레이팅 프로그램을 운영하며 국내외 유망 스타트업의 선발부터 데모데이까지 성장 과정을 지원한다. 단국대학교 무역학과 전공.',
+          en: 'Runs the SparkLabs batch acceleration program, supporting promising Korean and global startups from selection through demo day. Studied International Trade at Dankook University.',
+        },
+      },
     ],
   },
   {
@@ -362,25 +373,25 @@ export const teamByDivision: TeamDivision[] = [
         },
       },
       {
-        slug: 'seungwon-park',
-        name: 'Seung Won Park',
-        koName: '박승원',
-        title: { ko: '팀장, Innovation Team', en: 'Team Lead, Innovation Team' },
-        entity: 'korea',
-        bio: {
-          ko: '정부지원 사업과 이노베이션 사업을 통해 스타트업을 발굴하고 액셀러레이팅 프로그램을 기획·운영한다. 前 상록대학교 산학협력단 현업매니저, 서울지역 창업보육매니저협의회 사무국장.',
-          en: 'Sources startups and builds acceleration programs through government- and corporate-funded innovation initiatives. Previously at Sangrok University\'s Industry-Academic Cooperation Foundation and Secretary General of the Seoul Incubator Managers Council.',
-        },
-      },
-      {
         slug: 'yejin-sim',
         name: 'Ye Jin Sim',
         koName: '심예진',
+        title: { ko: '팀장, Innovation Team', en: 'Team Lead, Innovation Team' },
+        entity: 'korea',
+        bio: {
+          ko: '초기 스타트업을 발굴하고 성장을 지원하는 이노베이션 프로그램을 기획·운영한다. 前 씨엔티테크(주) 팀장, (사)한국여성벤처협회 주임.',
+          en: 'Builds and runs innovation programs that discover and scale early-stage startups. Previously Team Lead at CNTTech and Assistant Manager at the Korea Women Venture Association.',
+        },
+      },
+      {
+        slug: 'donghyun-hong',
+        name: 'Donghyun Hong',
+        koName: '홍동현',
         title: { ko: '선임매니저, Innovation Team', en: 'Senior Manager, Innovation Team' },
         entity: 'korea',
         bio: {
-          ko: '초기 스타트업을 발굴하고 성장을 지원하는 이노베이션 프로그램을 기획·운영한다. 前 쎄엔티파크(주) 팀장, (사)한국여성벤처협회 주임.',
-          en: 'Builds and runs innovation programs that discover and scale early-stage startups. Previously Team Lead at Senty Park and at the Korea Women-Owned Business Association.',
+          ko: '스타트업을 발굴하고 성장 지원 프로그램을 기획·운영한다. 前 와이앤아처(주) 선임심사역, 서강대학교 창업지원단 연구원, 대한상공회의소 중소기업훈련지원센터 주임, 한국교통대학교 창업지원단 매니저. 경일대학교 심리치료학과(벤처창업연계전공).',
+          en: 'Sources startups and designs and runs growth programs. Previously Senior Investment Manager at Y&Archer, Researcher at Sogang University\'s Startup Support Center, Associate at the Korea Chamber of Commerce and Industry\'s SME Training Support Center, and Manager at Korea National University of Transportation\'s Startup Support Center. Studied Psychotherapy (interdisciplinary major in Venture Startup) at Kyungil University.',
         },
       },
       {
@@ -427,6 +438,17 @@ export const teamByDivision: TeamDivision[] = [
           en: 'Runs SparkLabs\' global acceleration programs inside the Innovation Team. Former Investment Manager at OpenNu and Manager at Startup Alliance.',
         },
       },
+      {
+        slug: 'sanghyeon-lee',
+        name: 'Sanghyeon Lee',
+        koName: '이상현',
+        title: { ko: '매니저, Innovation Team', en: 'Manager, Innovation Team' },
+        entity: 'korea',
+        bio: {
+          ko: '초기 스타트업 대상 액셀러레이팅 프로그램을 기획·운영한다. 前 단국대학교 창업지원단 매니저, 씨엔티테크(주) 매니저, 서울 AI 허브(구 AI 양재 허브) 사업운영팀 매니저.',
+          en: 'Plans and runs acceleration programs for early-stage startups. Previously Manager at Dankook University\'s Startup Support Foundation, Manager at CNTTech, and Business Operations Manager at Seoul AI Hub (formerly AI Yangjae Hub).',
+        },
+      },
     ],
   },
   {
@@ -459,7 +481,7 @@ export const teamByDivision: TeamDivision[] = [
         slug: 'anthony-rhim',
         name: 'Anthony Rhim',
         koName: '임해룡',
-        title: { ko: '심사역, VC Division 1', en: 'Investment Associate, VC Division 1' },
+        title: { ko: '수석심사역, VC Division 1', en: 'Principal, Investment, VC Division 1' },
         entity: 'korea',
         bio: {
           ko: '스파크랩 포트폴리오를 발굴하는 투자심사 업무를 담당한다. 前 라구나인베스트먼트·트랜스링크 인베스트먼트 투자심사.',
@@ -570,17 +592,6 @@ export const teamByDivision: TeamDivision[] = [
         bio: {
           ko: '스파크랩과 스파크랩그룹(파트너스·벤처스) 펀드들의 재무회계를 담당한다. 前 ㈜트라이아노르즈 경영지원팀 팀장, ㈜쿠아인베스트먼트 경영지원실 과장.',
           en: 'Oversees finance and accounting across SparkLabs and SparkLabs group funds (Partners / Ventures). Previously Head of Management Support at Trianors and Senior Manager at Kua Investment.',
-        },
-      },
-      {
-        slug: 'gayeong-noh',
-        name: 'Gayeong Noh',
-        koName: '노가영',
-        title: { ko: '매니저, Management Support', en: 'Manager, Management Support' },
-        entity: 'korea',
-        bio: {
-          ko: '스파크랩 임직원의 급여·회계·총무 업무를 담당한다. 前 동남화/법인인 대리. 전북대학교 경영학부(회계학)·영어영문학 전공.',
-          en: 'Runs payroll, accounting and general affairs for the SparkLabs team. Previously at Dongnamhwa. BA in Business (Accounting) and English from Jeonbuk National University.',
         },
       },
     ],

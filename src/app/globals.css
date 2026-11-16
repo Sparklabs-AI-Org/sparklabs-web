@@ -17,6 +17,15 @@
   body {
     @apply bg-white text-ink font-sans antialiased;
     line-height: 1.7;
+    /* Korean: wrap between words, not mid-word */
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 
   /* Focus ring (accessible) */
