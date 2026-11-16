@@ -43,8 +43,8 @@ export const coFounders: TeamMember[] = [
     },
     entity: 'korea',
     bio: {
-      ko: '넥슨 포탈 본부장과 넥슨 개발 자회사 넥슨노바 대표를 지냈고, Studio Ex (디즈니 인수)에 초기 투자했다. 스파크랩 공동 창업 후 대한민국 대표 액셀러레이터로 성장시켰다.',
-      en: 'Former head of Nexon\'s portal and CEO of Nexonova, Nexon\'s game development subsidiary. Founding investor in Studio Ex (acquired by Disney). Co-founded SparkLabs and grew it into Korea\'s flagship accelerator.',
+      ko: '넥슨 포탈 본부장과 넥슨 개발 자회사 넥슨노바 대표를 지냈고, 게임회사 Studio Ex(디즈니 인수)를 공동 설립했다. 스파크랩 공동 창업 후 대한민국 대표 액셀러레이터로 성장시켰다.',
+      en: 'Former head of Nexon\'s portal and CEO of Nexonova, Nexon\'s game development subsidiary. Co-founded game company Studio Ex (acquired by Disney). Co-founded SparkLabs and grew it into Korea\'s flagship accelerator.',
     },
   },
   {
@@ -57,8 +57,8 @@ export const coFounders: TeamMember[] = [
     },
     entity: 'group',
     bio: {
-      ko: 'Hostway 공동 창업자 및 베스핀글로벌 공동 창업자·회장. 스파크랩 글로벌 네트워크 확장을 이끌고 있다.',
-      en: 'Co-founder of Hostway and Co-founder & Chairman of Bespin Global. Leads SparkLabs\' global network expansion.',
+      ko: '1998년 미국에서 Hostway를 공동 창업해 2014년 미국 사모펀드에 엑시트한 연쇄 창업가. 2015년 베스핀글로벌을 한국과 중국에서 출범시켰으며, 베스핀글로벌 대표이사와 뉴베리글로벌 수장을 맡았다.',
+      en: 'Serial entrepreneur who co-founded Hostway in the US in 1998 and exited to a US private equity fund in 2014. Launched Bespin Global in Korea and China in 2015; his experience includes serving as CEO of Bespin Global and of Newbury Global.',
     },
   },
   {
@@ -71,8 +71,8 @@ export const coFounders: TeamMember[] = [
     },
     entity: 'group',
     bio: {
-      ko: 'Vidquik CEO, Lunsford Group, iRG를 거친 연쇄 창업가. VentureBeat·Mashable·TechCrunch·ReadWrite 기고가로 글로벌 테크 생태계에 영향력을 행사해 왔다.',
-      en: 'Serial entrepreneur (CEO at Vidquik, Lunsford Group, iRG). Regular contributor to VentureBeat, Mashable, TechCrunch, and ReadWrite.',
+      ko: 'Vidquik 공동설립자 겸 CEO, Lunsford Group Managing Director, GoingOn Networks 공동설립자, 아시아 투자은행 iRG 이사를 거친 연쇄 창업가. VentureBeat·Mashable·TechCrunch·ReadWrite에 칼럼을 기고한다.',
+      en: 'Serial entrepreneur: Co-founder and CEO of Vidquik, Managing Director of Lunsford Group, Co-founder of GoingOn Networks, and Director at Asian investment bank iRG. Columnist for VentureBeat, Mashable, TechCrunch, and ReadWrite.',
     },
   },
   {
@@ -85,8 +85,8 @@ export const coFounders: TeamMember[] = [
     },
     entity: 'korea',
     bio: {
-      ko: '텐센트 코리아 BD 디렉터 출신으로 스파크랩 코리아의 액셀러레이터 프로그램을 이끈다. 포도트리·Vertigo Games·NHN USA 경력.',
-      en: 'Leads SparkLabs Korea\'s accelerator program. Former BD Director at Tencent Korea, with experience at Podotree, Vertigo Games, and NHN USA.',
+      ko: '텐센트 코리아 해외 사업 개발실 총괄 출신으로 스파크랩 코리아의 액셀러레이터 프로그램을 총괄한다. 포도트리·Vertigo Games·NHN USA 경력.',
+      en: 'Leads SparkLabs Korea\'s accelerator program. Formerly led international business development at Tencent Korea, with experience at PodoTree, Vertigo Games, and NHN USA.',
     },
   },
   {
@@ -99,8 +99,8 @@ export const coFounders: TeamMember[] = [
     },
     entity: 'korea',
     bio: {
-      ko: '스파크랩 코리아 파트너. 포트폴리오사의 후속 투자·글로벌 확장을 담당하며, 심사·멘토링·파트너십 트랙을 이끈다.',
-      en: 'Partner at SparkLabs Korea. Drives follow-on investments and global expansion for portfolio companies across the investment, mentorship, and partnership tracks.',
+      ko: 'SparkLabs Abu Dhabi 대표로 벤처투자를 이끌고 있으며, 한국의 가장 큰 웹3 빌더 플랫폼 중 하나인 Trinity Venture Studio의 공동창업자다. 알할리 홀딩 그룹(Al Ahli Holding Group, AAHG) 라이프스타일 부문 CEO, Memebox 사업 개발, SK holdings C&C 전략 기획을 거쳤다.',
+      en: 'Leads venture investments as Managing Partner of SparkLabs Abu Dhabi and is a co-founder of Trinity Venture Studio, one of Korea\'s largest Web3 builder platforms. Previously CEO of the Lifestyle Division at Al Ahli Holding Group (AAHG), with earlier roles in business development at Memebox and strategy & planning at SK Holdings C&C.',
     },
   },
 ];
@@ -150,7 +150,7 @@ export const entityPartners: TeamMember[] = [
   },
   {
     slug: 'malcom-nutt',
-    name: 'Malcom Nutt',
+    name: 'Malcolm Nutt',
     title: {
       ko: 'Partner, SparkLabs Cultiv8',
       en: 'Partner, SparkLabs Cultiv8',
@@ -188,7 +188,7 @@ export const venturePartners: TeamMember[] = [
     entity: 'korea',
     bio: {
       ko: '한국 최초 메이저리거. LA 다저스 입단 후 메이저리그 통산 124승을 기록한 한국야구의 글로벌 아이콘. 1997년부터 박찬호 장학재단을 운영하며 유소년 육성에 힘써왔고, 글로벌 진출을 목표로 하는 스타트업을 지원하기 위해 스파크랩 벤처 파트너로 합류했다.',
-      en: 'Korea\'s first Major League Baseball player with 124 career MLB wins — the Asian record. Runs the Chan Ho Park Foundation for youth baseball. Joined SparkLabs as a Venture Partner to help Korean startups make the leap into global markets.',
+      en: 'Korea\'s first Major League Baseball player with 124 career MLB wins — the most by an Asian pitcher. Has run the Chan Ho Park Scholarship Foundation since 1997 to nurture youth baseball talent. Joined SparkLabs as a Venture Partner to support startups aiming for global expansion.',
     },
   },
   {
@@ -199,7 +199,7 @@ export const venturePartners: TeamMember[] = [
     entity: 'korea',
     bio: {
       ko: '베스핀글로벌 한국 총괄 대표. KPMG Korea 창업 멤버로 22년간 대한민국 최고의 M&A 하우스로 성장시키는 데 핵심 역할을 했고, KPMG China 한국 책임자로서 헬스케어 분야 중심의 중국 진출도 이끌었다. 카카오 사외이사·감사위원장, 기획재정부 혁신성장본부 자문위원 등을 역임하며 6년간 1,500개가 넘는 스타트업을 멘토링해 왔다.',
-      en: 'Korea Country Head at Bespin Global. Founding member of KPMG Korea, where he played a key role for 22 years in building the country\'s leading M&A advisory house, and led KPMG China\'s Korea desk with a healthcare focus. Former Independent Director & Head of Audit at Kakao and advisor to Korea\'s Ministry of Economy. Has mentored 1,500+ startups over six years as an active angel investor.',
+      en: 'CEO of Bespin Global Korea. Founding member of KPMG Korea, where he played a key role for 22 years in building the country\'s top M&A house, and served as Korea Head of KPMG China with a healthcare focus. Former Outside Director and Chairman of the Audit Committee at Kakao, and advisory committee member for the Innovation Growth Division at Korea\'s Ministry of Economy and Finance. Has mentored 1,500+ startups over six years as an active angel investor.',
     },
   },
   {
@@ -209,8 +209,8 @@ export const venturePartners: TeamMember[] = [
     title: { ko: '벤처 파트너', en: 'Venture Partner' },
     entity: 'korea',
     bio: {
-      ko: 'Dialoguespace 대표이사로 KT와 공동 사업을 통해 KB국민은행·삼성카드 등 15만여 금융·법인 고객에 대용량 메시징 서비스를 제공하고 있다. 이전에는 P2P 기반 음악 공유 서비스 소리바다 개발본부장으로 Audio Fingerprinting 기반 필터링 시스템을 개발하고 Sony BMG·Universal·EMI·Warner 등 세계 4대 음반사와 음원 연동을 이끌었다.',
-      en: 'CEO of Dialoguespace, which serves 150,000+ corporate clients (KB Kookmin Bank, Samsung Card, Hana Card and more) with high-volume messaging infrastructure in partnership with KT. Previously Head of Engineering at Soribada — "Korea\'s Napster" — where he built the audio-fingerprinting filtering system and landed catalog deals with Sony BMG, Universal, EMI and Warner.',
+      ko: 'Dialoguespace 대표이사로 KT와 공동 사업을 통해 KB은행·삼성카드·하나카드 등 금융권을 포함한 15만여 법인 및 개인사업자에게 대용량 메시징 서비스를 제공하고 있다. 이전에는 P2P 기반 음악 공유 서비스 소리바다 개발본부장으로 Audio Fingerprinting 기반 필터링 시스템을 개발하고 Sony BMG·Universal·EMI·Warner 등 세계 4대 음반사와 음원 연동 작업을 진행했다.',
+      en: 'CEO of Dialoguespace, which provides high-capacity messaging services in a joint business with KT to approximately 150,000 corporate and individual business customers, including financial-sector clients such as KB Bank, Samsung Card and Hana Card. Previously Director of Development at Soribada — "Korea\'s Napster" — where he built the audio-fingerprinting filtering system and carried out music integration work with Sony BMG, Universal, EMI and Warner.',
     },
   },
   {
@@ -220,8 +220,8 @@ export const venturePartners: TeamMember[] = [
     title: { ko: '벤처 파트너', en: 'Venture Partner' },
     entity: 'korea',
     bio: {
-      ko: 'Meta 엔지니어링 디렉터. 2007년 약 200번째로 입사한 최장기 근속자 중 한 명으로, 가장 최근에는 NPE(New Product Experimentation) Korea 리드를 맡았다. Instagram Growth 엔지니어링 팀을 창설해 사용자를 1억 7,000만에서 11억 명으로 키웠고, Oculus에서 Quest 헤드셋의 Horizon Home·Guardian 팀을 이끌었다. Facebook 모바일 전환과 Growth 팀 창립 멤버.',
-      en: 'Engineering Director at Meta. Joined Facebook in 2007 as roughly the 200th employee; still one of the company\'s longest-tenured engineers. Most recently led NPE Korea, Meta\'s in-house incubator. Founded and led Instagram\'s Growth engineering team that took the product from 170M to 1.1B users, and led engineering for Oculus Quest\'s Horizon Home, Guardian, and Notifications. Founding member of Facebook\'s mobile and Growth teams.',
+      ko: 'Meta 엔지니어링 디렉터. 2007년 약 200번째로 입사한 최장기 근속자 중 한 명으로, 가장 최근에는 NPE(New Product Experimentation) Korea 리드를 맡았다. Instagram Growth 엔지니어링 팀을 창설해 사용자를 1억 7,000만에서 11억 명으로 키웠고, Oculus에서 Quest 헤드셋의 Horizon Home·Guardian 팀을 이끌었다. Facebook 안드로이드 팀과 최초 Growth 팀의 창립 멤버.',
+      en: 'Engineering Director at Meta. Joined Facebook in 2007 as roughly the 200th employee; now its 11th longest-tenured employee. Most recently led NPE Korea, Meta\'s in-house incubator. Founded and led Instagram\'s Growth engineering team that took the product from 170M to 1.1B users, and led engineering for Oculus Quest\'s Horizon Home, Guardian, and Notifications. Founding member of Facebook\'s Android team and its original Growth team.',
     },
   },
   {
@@ -231,8 +231,8 @@ export const venturePartners: TeamMember[] = [
     title: { ko: '벤처 파트너', en: 'Venture Partner' },
     entity: 'korea',
     bio: {
-      ko: '블라인드(Blind) 공동창업자 겸 前 CBO. 미국 시장 진출을 이끌어 페이스북·구글·마이크로소프트 직원 커뮤니티로 자리 잡게 했으며, 블라인드는 Time지 "세계에서 가장 영향력 있는 100대 기업"에 선정됐다. 티몬 세일즈 디렉터로 200명 규모 팀을 총괄한 경험이 있고, 현재 타입캐스트·오늘의집(버킷플레이스)·라이너의 고문으로 한국 스타트업의 글로벌 진출을 돕고 있다.',
-      en: 'Co-founder and former CBO of Blind, where he led the company\'s expansion into the US and established its foothold with engineers at Facebook, Google and Microsoft — earning Blind a spot on TIME\'s 100 Most Influential Companies. Former Sales Director at TMON overseeing a 200-person team. Currently advising Typecast, OHouse (Bucketplace) and Liner on international growth.',
+      ko: '블라인드(Blind) 공동창업자 겸 前 CBO. 미국 시장 진출을 이끌어 페이스북·구글·마이크로소프트 직원 커뮤니티로 자리 잡게 했으며, 블라인드는 Time지 "세계에서 가장 영향력 있는 100대 기업"에 선정됐다. 티몬 세일즈 디렉터로 200명 규모 세일즈팀의 KPI 관리와 세일즈 교육을 주도했고, 현재 타입캐스트·버킷플레이스(오하우스)·라이너의 고문으로 한국 스타트업의 글로벌 진출을 돕고 있다.',
+      en: 'Co-founder and former CBO of Blind, where he led the company\'s expansion into the US and established its foothold with employees at Facebook, Google and Microsoft — earning Blind a spot on TIME\'s 100 Most Influential Companies. Former Sales Director at TMON, where he led KPI management and sales training for a 200-person sales team. Currently an advisor to Typecast, Bucketplace (Ohouse) and Liner.',
     },
   },
   {
@@ -241,7 +241,7 @@ export const venturePartners: TeamMember[] = [
     title: { ko: '벤처 파트너', en: 'Venture Partner' },
     entity: 'korea',
     bio: {
-      ko: 'AI 기반 10배 성장을 지원하는 AI Fluent 공동창업자 겸 CEO. Confirm.io에서 Director of Product로 Meta(Facebook) 인수를 이끌었고, IDEMIA에서 미국·프랑스·폴란드 50명 규모 글로벌 팀을 지휘하며 머신러닝 기반 신원확인 플랫폼을 개발했다. Neo.Tax의 첫 프로덕트 리드로 Series A 1,000만 달러 유치를 이끌었고, TripAdvisor 모바일팀에서 2.7억 사용자 규모 기능을 출시한 바 있다. 미 해병대 군수 장교로 복무. 성균관대 MBA 겸임강사.',
+      ko: 'AI 기반 10배 성장을 지원하는 AI Fluent 공동창업자 겸 CEO. Confirm.io에서 Director of Product로 Meta(Facebook) 인수를 이끌었고, IDEMIA에서 미국·프랑스·폴란드에 걸친 50인 이상의 글로벌 팀을 이끌며 머신러닝 기반 신원확인 플랫폼을 개발했다. Neo.Tax의 첫 프로덕트 리드로 Series A 1,000만 달러 유치를 이끌었고, TripAdvisor 모바일팀에서 2.7억 사용자 규모 기능을 출시한 바 있다. 미 해병대 군수 장교로 복무. 성균관대 MBA 겸임강사.',
       en: 'Co-founder & CEO of AI Fluent, which drives 10x growth through AI transformation. Previously led product at Confirm.io through its acquisition by Meta, managed a 50+ person global team at IDEMIA across the US/France/Poland building ML-based identity verification, and was the first Product Lead at Neo.Tax — raising a $10M Series A. Shipped features reaching 270M+ users at TripAdvisor. Former US Marine Corps Logistics Officer deployed to southern Afghanistan. Adjunct lecturer in entrepreneurship and AI at Sungkyunkwan MBA.',
     },
   },
@@ -252,8 +252,8 @@ export const venturePartners: TeamMember[] = [
     title: { ko: '벤처 파트너', en: 'Venture Partner' },
     entity: 'korea',
     bio: {
-      ko: '스파크랩의 첫 컴퍼니 빌딩 프로젝트인 스파크플러스(SPARKPLUS) 창업 CEO. 공유오피스 사업을 5년 만에 연 매출 750억 원 규모의 국내 선도 운영사로 키워 800억 원 투자유치와 대기업 지분 매각을 성공시켰다. 前 Monitor Deloitte 서울 오피스 전략컨설턴트, GS홈쇼핑 M&A 팀 출신이며, WePlanet 공동창업자로 스파크랩 1기 배치에 참여했다.',
-      en: 'Founding CEO of SparkPlus, SparkLabs\' first company-building project, which he scaled to ₩75B in annual revenue as Korea\'s leading coworking operator within five years — culminating in an ₩80B funding round and a strategic sale to a major Korean conglomerate. Former strategy consultant at Monitor Deloitte Seoul and the GS Home Shopping M&A team. Co-founded WePlanet, which went through SparkLabs\' very first batch.',
+      ko: '스파크랩의 첫 컴퍼니 빌딩 프로젝트인 스파크플러스(SPARKPLUS)의 CEO를 역임했다. 창업 초기부터 함께하며 8년 만에 매출 750억 원 규모의 국내 선도 공유오피스 운영사로 키워 800억 원 투자유치와 대기업 지분 매각을 성공시켰다. 前 Monitor Deloitte 서울 오피스 전략컨설턴트, GS홀딩스 M&A팀 출신이며, WePlanet 공동창업자로 스파크랩 1기 배치에 참여했다.',
+      en: 'Former CEO of SparkPlus, SparkLabs\' first company-building project, which he grew over eight years into a leading Korean coworking operator with ₩75B in revenue — raising ₩80B in funding and completing an equity sale to a major Korean conglomerate. Former strategy consultant at Monitor Deloitte Seoul and member of the GS Holdings M&A team. Co-founded WePlanet, which went through SparkLabs\' very first batch.',
     },
   },
 ];
@@ -273,8 +273,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '전무, Management Advisor', en: 'Managing Director, Management Advisor' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩그룹의 대외협력 부문을 총괄한다. 법무법인 대해아주 총무부장, ㈜케이아나라와 ㈜이노티브 법무·관리 본부장, ㈜랜엔드에스사이언트 대표이사를 역임했다.',
-          en: 'Heads external affairs across the SparkLabs group. Previously General Affairs Chief at Daehae Aju Law Firm, Head of Legal & Admin at Kianara and Innotive, and CEO of Lane&S Sciient.',
+          ko: '스파크랩그룹의 대외협력 부문을 총괄한다. 현재 법무법인 대륙아주 송무부장이며, ㈜헤이아니타 법무·관리 본부장, ㈜이노티브 법무·관리 이사, ㈜한앤드어소시에이트 대표를 역임했다.',
+          en: 'Heads external affairs across the SparkLabs group. Currently Head of Litigation at Daelyuk Aju Law Firm; previously Head of the Legal & Administrative Division at Hey Anita, Director of Legal & Administrative at Innotive, and CEO of Han & Associates.',
         },
       },
       {
@@ -301,8 +301,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '전무, Accelerator Division', en: 'Managing Director, Accelerator Division' },
         entity: 'korea',
         bio: {
-          ko: '정부기관 연계 스타트업 육성 프로그램과 기업 오픈이노베이션 프로그램 운영을 총괄한다. 라쿨드아크 액셀러레이팅 총괄, 무선블루·버티고게임즈·오토로로코리아·삼보컴퓨터를 거쳤다.',
-          en: 'Heads government-linked startup acceleration programs and corporate open-innovation engagements. Previously led acceleration at La Cold Ark, and held roles at Musunblue, Vertigo Games, Otoro Korea and Sambo Computer.',
+          ko: '정부기관 연계 스타트업 육성 프로그램과 기업 오픈이노베이션 프로그램 운영을 총괄한다. ㈜골드아크 액셀러레이팅 총괄을 지냈고, ㈜모션블루·㈜버티고게임즈·㈜모토로라코리아·㈜삼보컴퓨터를 거쳤다.',
+          en: 'Heads government-linked startup acceleration programs and corporate open-innovation engagements. Previously Head of Accelerating at Gold Arc, and held roles at Motion Blue, Vertigo Games, Motorola Korea and Sambo Computer.',
         },
       },
     ],
@@ -318,8 +318,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '상무, Batch Team', en: 'Executive Director, Batch Team' },
         entity: 'korea',
         bio: {
-          ko: '초기 단계 스타트업을 발굴하고, 자금·멘토링·네트워킹·교육과 데모데이 무대를 포함한 이니셔티브 전반을 이끈다. 前 Square Chief Product Officer이자 월드뷰·입구정한의원 창업자로, 뉴욕대 치과대학(DDS)과 존스홉킨스(Public Health) 학위를 가지고 있다.',
-          en: 'Leads end-to-end batch programming — sourcing early-stage founders and delivering capital, mentorship, networking, curriculum and the demo-day stage. Former Chief Product Officer at Square and founder of Worldview and Ipgujeong Dental Clinic. DDS from NYU College of Dentistry; BA in Public Health from Johns Hopkins.',
+          ko: '초기 단계 스타트업을 발굴하고, 자금·멘토링·네트워킹·교육과 데모데이 무대를 포함한 이니셔티브 전반을 이끈다. 前 스팬딧 Chief Product Officer이자 위드마이 창업자로, 압구정민치과 운영진과 치과의사(하와이·워싱턴 DC)로 일했다. 뉴욕대 치과대학(DDS)과 존스홉킨스(Public Health, BA) 학위를 가지고 있다.',
+          en: 'Leads end-to-end batch programming — sourcing early-stage founders and delivering capital, mentorship, networking, curriculum and the demo-day stage. Former Chief Product Officer at Spendit and founder of Withmy; previously part of the management of Apgujeong Min Dental Clinic and a practicing dentist (Hawaii, Washington DC). DDS from NYU College of Dentistry; BA in Public Health from Johns Hopkins.',
         },
       },
       {
@@ -340,8 +340,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '매니저, Batch Team', en: 'Manager, Batch Team' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩 배치팀의 액셀러레이팅 프로그램을 운영하며 선발부터 데모데이까지 과정을 지원한다. ㈜베이캠스 프로젝트 매니저와 스파크플러스 커뮤니티 매니저를 거쳤다.',
-          en: 'Supports the SparkLabs batch program from founder selection to demo day. Previously Project Manager at Baycams and Community Manager at SparkPlus.',
+          ko: '스파크랩 배치팀의 액셀러레이팅 프로그램을 운영하며 선발부터 데모데이까지 과정을 지원한다. 주식회사 베어랩스 프로젝트 매니저와 스파크플러스 커뮤니티 매니저를 거쳤다.',
+          en: 'Supports the SparkLabs batch program from founder selection to demo day. Previously Project Manager at Bearlabs and Community Manager at SparkPlus.',
         },
       },
       {
@@ -368,8 +368,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '상무, Innovation Team', en: 'Executive Director, Innovation Team' },
         entity: 'korea',
         bio: {
-          ko: '스타트업 생태계 프로그램을 기획해 이해관계자와 창업가를 연결하며 포트폴리오 성장을 돕는다. 前 베이븐스 대표, 스파크플러스·한국여성경제인협회 경력.',
-          en: 'Designs ecosystem programs that connect founders with stakeholders and accelerate portfolio growth. Former CEO of Bebbens; prior roles at SparkPlus and the Korea Women Entrepreneurs Association.',
+          ko: '스타트업 생태계 프로그램을 기획해 이해관계자와 창업가를 연결하며 포트폴리오 성장을 돕는다. 前 베어랩스 대표, 스파크플러스 플래닝실 실장, 한국여성경제인협회 과장.',
+          en: 'Designs ecosystem programs that connect founders with stakeholders and accelerate portfolio growth. Former CEO of Bearlabs; previously Planning Office Director at SparkPlus and Manager at the Korea Women Entrepreneurs Association.',
         },
       },
       {
@@ -401,8 +401,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '매니저, Innovation Team', en: 'Manager, Innovation Team' },
         entity: 'korea',
         bio: {
-          ko: 'Early-stage 스타트업을 발굴하고 정부·기관 사업 및 이노베이션 액셀러레이팅 프로그램을 기획·운영한다. 前 블루포인트 이노베이션팀 RA, 아산나눔재단 영세계업 인턴.',
-          en: 'Sources early-stage startups and runs government, institutional and innovation acceleration programs. Previously Research Associate at Bluepoint\'s Innovation Team and an intern at the Asan Nanum Foundation.',
+          ko: 'Early-stage 스타트업을 발굴하고 정부·기관 사업 및 이노베이션 액셀러레이팅 프로그램을 기획·운영한다. 前 블루포인트 이노베이션팀 RA, 아산나눔재단 생태계팀 인턴.',
+          en: 'Sources early-stage startups and runs government, institutional and innovation acceleration programs. Previously Research Associate at Bluepoint\'s Innovation Team and an Ecosystem Team intern at the Asan Nanum Foundation.',
         },
       },
       {
@@ -413,7 +413,7 @@ export const teamByDivision: TeamDivision[] = [
         entity: 'korea',
         bio: {
           ko: '글로벌 스타트업 성장을 지원하는 액셀러레이팅 프로그램을 기획·운영한다. 前 한불상공회의소 세일즈 어시스턴트 인턴.',
-          en: 'Designs and operates acceleration programs that help global startups scale. Previously a Sales Assistant intern at the Korea-France Chamber of Commerce.',
+          en: 'Designs and operates acceleration programs that help global startups scale. Previously a Sales Assistant intern at the French Chamber of Commerce and Industry in Korea.',
         },
       },
       {
@@ -423,8 +423,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '매니저, Innovation Team', en: 'Manager, Innovation Team' },
         entity: 'korea',
         bio: {
-          ko: '동남권 창업 생태계 활성화를 위해 지역 창업자 대상 사업을 기획·운영한다. 前 ㈜자스, 경남대학교와 부경대학교 창업지원단 경력.',
-          en: 'Plans and runs regional programs activating the startup ecosystem across southeastern Korea. Previously at Jas Corp. and the startup support offices of Kyungnam and Pukyong National universities.',
+          ko: '동남권 창업 생태계 활성화를 위해 지역 창업자 대상 사업을 기획·운영한다. 前 (주)나스, 경성대학교와 부경대학교 창업지원단 경력.',
+          en: 'Plans and runs regional programs activating the startup ecosystem across southeastern Korea. Previously at Nass Co., Ltd. and the startup support centers of Kyungsung University and Pukyong National University.',
         },
       },
       {
@@ -434,8 +434,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '매니저, Innovation Team', en: 'Manager, Innovation Team' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩 액셀러레이터본부 이노베이션팀에서 글로벌 액셀러레이팅 프로그램을 담당한다. 前 ㈜오픈뉴 투자사업부 매니저, 스타트업얼라이언스 매니저.',
-          en: 'Runs SparkLabs\' global acceleration programs inside the Innovation Team. Former Investment Manager at OpenNu and Manager at Startup Alliance.',
+          ko: '스파크랩 액셀러레이터본부 이노베이션팀에서 글로벌 액셀러레이팅 프로그램을 담당한다. 前 (주)오픈놀 투자사업부 매니저, 스타트업얼라이언스 매니저.',
+          en: 'Runs SparkLabs\' global acceleration programs inside the Innovation Team. Former Investment Division Manager at Opennol and Manager at Startup Alliance.',
         },
       },
       {
@@ -473,8 +473,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '매니저, VC Division 1', en: 'Manager, VC Division 1' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩 펀드와 개인투자조합 관리에 필요한 전반적인 업무를 담당한다. 前 유진마그룹코리아 LP본부(펀드 관리).',
-          en: 'Handles end-to-end operations for SparkLabs\' funds and private investment vehicles. Previously in the LP/fund administration team at Eugene Ma Group Korea.',
+          ko: '스파크랩 개인투자조합 관리에 필요한 전반적인 업무를 담당한다. 前 요즈마그룹코리아 LPM본부(펀드관리).',
+          en: 'Handles the overall work of managing SparkLabs\' individual investment partnerships. Previously in the LPM Division (fund management) at Yozma Group Korea.',
         },
       },
       {
@@ -485,7 +485,7 @@ export const teamByDivision: TeamDivision[] = [
         entity: 'korea',
         bio: {
           ko: '스파크랩 포트폴리오를 발굴하는 투자심사 업무를 담당한다. 前 라구나인베스트먼트·트랜스링크 인베스트먼트 투자심사.',
-          en: 'Sources and evaluates SparkLabs deals as part of the investment committee. Previously in deal teams at Laguna Investment and TransLink Capital.',
+          en: 'Sources and evaluates deals for the SparkLabs portfolio. Previously in investment review at Laguna Investment and Translink Investment.',
         },
       },
       {
@@ -495,8 +495,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '심사역, VC Division 1', en: 'Investment Associate, VC Division 1' },
         entity: 'korea',
         bio: {
-          ko: '스타트업의 시작부터 도약까지 함께 고민하는 페이스메이커. 투자 검토와 포트폴리오 관리, 조합 정산 업무를 담당한다. 前 경기콘텐츠진흥원 매니저.',
-          en: 'A pace-maker for founders from day one to breakout. Handles deal screening, portfolio management and fund settlement. Previously Manager at Gyeonggi Content Agency.',
+          ko: '스타트업의 시작부터 도약까지 함께 고민하는 페이스메이커. 스타트업 투자와 관리, 조합 청산 업무를 담당한다. 前 경기콘텐츠진흥원 매니저.',
+          en: 'A pace-maker for founders from day one to breakout. Handles startup investment and management, and partnership liquidation work. Previously Manager at Gyeonggi Content Agency.',
         },
       },
       {
@@ -506,8 +506,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '심사역, VC Division 1', en: 'Investment Associate, VC Division 1' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩 포트폴리오를 발굴하는 투자심사 업무를 담당한다. 前 언더독스 디렉터, 아르곤 사업기획실 과장, 처들에드립 창업.',
-          en: 'Sources and evaluates SparkLabs deals. Former Director at Underdogs, Senior Manager of Business Planning at Argon, and founder of Chdre-Edrip.',
+          ko: '스파크랩 포트폴리오를 발굴하는 투자심사 업무를 담당한다. 前 언더독스 디렉터, 아르콘 사업기획팀 과장, 피플액트랩 창업.',
+          en: 'Sources and evaluates SparkLabs deals. Former Director at Underdogs, Business Planning Team Manager at Arcon, and founder of PeopleActLab.',
         },
       },
       {
@@ -518,7 +518,7 @@ export const teamByDivision: TeamDivision[] = [
         entity: 'korea',
         bio: {
           ko: '스파크랩에서 TIPS 프로그램 운영 전반을 담당한다. 강남대학교 경영학과 출신.',
-          en: 'Owns operations of SparkLabs\' TIPS program. BA in Business from Gangnam University.',
+          en: 'Owns operations of SparkLabs\' TIPS program. Studied Business Administration at Kangnam University.',
         },
       },
     ],
@@ -562,8 +562,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '상무, Communication Division', en: 'Executive Director, Communication Division' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩과 스파크랩그룹의 홍보와 마케팅, 투자사들의 대외 커뮤니케이션을 이끈다. 前 이뉴자 홍보팀 팀장, 선플맨나다 PR 매니저, 지오코리아 프로젝트 매니저.',
-          en: 'Leads communications and marketing across SparkLabs and its portfolio. Previously Head of PR at Enuja, PR Manager at Sunplemannada, and Project Manager at Geo Korea.',
+          ko: '스파크랩과 스파크랩그룹의 홍보와 마케팅, 투자사들의 대외 커뮤니케이션을 이끈다. 前 야놀자 홍보팀 팀장, 선을만나다 PR 매니저, 지오코리아 프로젝트 매니저.',
+          en: 'Leads communications and marketing across SparkLabs and its portfolio. Previously PR Team Leader at Yanolja, PR Manager at Seon, and Project Manager at GEO Korea.',
         },
       },
       {
@@ -574,7 +574,7 @@ export const teamByDivision: TeamDivision[] = [
         entity: 'korea',
         bio: {
           ko: '스파크랩의 대내외 홍보와 투자 포트폴리오사들의 홍보를 지원한다. 前 낙성벤처창업센터 홍보 매니저, 사회적경제지원센터 홍보팀 매니저.',
-          en: 'Runs internal and external communications and drives portfolio-company PR. Previously PR Manager at Nakseong Venture Center and at the Social Economy Support Center.',
+          en: 'Runs internal and external communications and drives portfolio-company PR. Previously PR Manager at Nakseong Venture Startup Center and PR Team Manager at the Social Economy Support Center.',
         },
       },
     ],
@@ -590,8 +590,8 @@ export const teamByDivision: TeamDivision[] = [
         title: { ko: '이사, Management Support', en: 'Director, Management Support' },
         entity: 'korea',
         bio: {
-          ko: '스파크랩과 스파크랩그룹(파트너스·벤처스) 펀드들의 재무회계를 담당한다. 前 ㈜트라이아노르즈 경영지원팀 팀장, ㈜쿠아인베스트먼트 경영지원실 과장.',
-          en: 'Oversees finance and accounting across SparkLabs and SparkLabs group funds (Partners / Ventures). Previously Head of Management Support at Trianors and Senior Manager at Kua Investment.',
+          ko: '스파크랩과 스파크랩그룹(파트너스·벤처스) 펀드들의 재무회계를 담당한다. 前 (주)프라이빗노트 경영지원팀 팀장, (주)퓨어인베스트먼트 경영지원 과장.',
+          en: 'Oversees finance and accounting across SparkLabs and SparkLabs group funds (Partners / Ventures). Previously Management Support Team Leader at Private Note and Management Support Manager at Pure Investment.',
         },
       },
     ],
@@ -623,8 +623,8 @@ export const boardOfAdvisors: Advisor[] = [
     affiliation: 'SparkLabs Korea',
     photo: '/team/advisors/michael-crow.jpg',
     bio: {
-      ko: '2002년 7월 1일 애리조나주립대 16대 총장으로 선출되어 "새로운 미국의 대학" 모델을 이끌고 있다. 그의 지도하에 애리조나주립대의 7만여 학생들은 학습·연구·창조성을 추구하며 애리조나와 국민의 삶의 질, 지속 가능한 성장, 경제적 경쟁력 향상에 기여한다. Biodesign Institute, Global Institute of Sustainability(GIOS), School of Sustainability, 법인제단, Mary Lou Fulton Teachers College 등 10개 이상의 초학제 연구기관을 설립했고, 재임 기간 연구 지출을 3배 가까이 증대시켰다. W. P. Carey 경영대학원, Ira A. Fulton 공학대학원, Mary Lou Fulton Teachers College 등의 기명권 수여를 선언했다. 前 컬럼비아대 부학장으로 컬럼비아 이노베이션 법인(현 Columbia Technology Ventures)과 Earth Institute 설립을 주도했고, 1998년 Center for Science, Policy, and Outcomes(CSPO)를 설립했다(2003년 애리조나주립대로 재편). CIA 벤처기금 In-Q-Tel 이사회 의장을 역임했으며, 국립행정 과학원 회원이자 혁신과 기업가정신 협의회·외교문제 위원회 멤버.',
-      en: 'Elected the 16th President of Arizona State University on July 1, 2002, where he leads the "New American University" model — combining academic excellence with massive research output and social impact for the 70,000+ ASU community. Founded 10+ transdisciplinary institutes including the Biodesign Institute, Global Institute of Sustainability (GIOS), School of Sustainability, and Mary Lou Fulton Teachers College, and roughly tripled ASU\'s research expenditure. Oversaw the naming of the W. P. Carey School of Business, Ira A. Fulton Schools of Engineering, and Mary Lou Fulton Teachers College. Previously Executive Vice Provost at Columbia, where he founded Columbia Innovation Enterprise (now Columbia Technology Ventures) and the Earth Institute, and in 1998 established the Center for Science, Policy, and Outcomes (CSPO, moved to ASU in 2003). Founding Chairman of In-Q-Tel, the CIA\'s venture capital fund. Member of the National Academy of Public Administration and the Council on Foreign Relations.',
+      ko: '2002년 7월 1일 애리조나주립대 16대 총장으로 선출되어 "새로운 미국의 대학" 모델을 이끌고 있다. 그의 지도하에 애리조나주립대의 7만여 학생들은 학습·연구·창조성을 추구하며 애리조나와 국민의 삶의 질, 지속 가능한 성장, 경제적 경쟁력 향상에 기여한다. Biodesign Institute, Global Institute of Sustainability(GIOS), School of Sustainability, Mary Lou Fulton Teachers College 등 10개 이상의 초학제 연구기관을 설립했고, 재임 기간 연구 지출을 3배 가까이 증대시켰다. W. P. Carey 경영대학원, Ira A. Fulton 공학대학원, Mary Lou Fulton Teachers College 등의 기명권 수여를 선언했다. 前 컬럼비아대 부학장으로 컬럼비아 이노베이션 법인(이후 Science and Technology Ventures로 개칭)과 Earth Institute 설립을 주도했고, 1998년 Center for Science, Policy, and Outcomes(CSPO)를 설립했다(2003년 애리조나주립대로 재편). CIA 벤처기금 In-Q-Tel 이사회 의장을 역임했으며, 국립행정 과학원 회원이자 혁신과 기업가정신 협의회·외교문제 위원회 멤버.',
+      en: 'Elected the 16th President of Arizona State University on July 1, 2002, where he leads the "New American University" model — combining academic excellence with massive research output and social impact for the 70,000+ ASU community. Founded 10+ transdisciplinary institutes including the Biodesign Institute, Global Institute of Sustainability (GIOS), School of Sustainability, and Mary Lou Fulton Teachers College, and roughly tripled ASU\'s research expenditure. Oversaw the naming of the W. P. Carey School of Business, Ira A. Fulton Schools of Engineering, and Mary Lou Fulton Teachers College. Previously Executive Vice Provost at Columbia, where he founded Columbia Innovation Enterprise (later renamed Science and Technology Ventures) and the Earth Institute, and in 1998 established the Center for Science, Policy, and Outcomes (CSPO, moved to ASU in 2003). Founding Chairman of In-Q-Tel, the CIA\'s venture capital fund. Member of the National Academy of Public Administration and the Council on Foreign Relations.',
     },
   },
   {
@@ -634,7 +634,7 @@ export const boardOfAdvisors: Advisor[] = [
     affiliation: 'SparkLabs Korea',
     photo: '/team/advisors/mark-cuban.jpg',
     bio: {
-      ko: '12살 때부터 집집마다 방문하여 쓰레기 봉투를 판매하면서 기업가로서 첫발을 내딛었다. 오늘날 마크는 HDNet·Broadcast.com·MicroSolutions를 설립한 성공적인 기업가이자 투자자이며, Mahalo·JungleCents.com·motionloft.com·Filesanywhere.com·네이키드 피자·140Fire.com 등 신생 업체에 투자해 왔다. 2006년 GQ 매거진 "올해의 인물" 수상자이며 뉴욕타임스 발행 잡지 "Year of Ideas"에 등재된 적이 있고, 케이블과 스포츠 산업 분야에서 가장 영향력 있는 인물 중 하나로 꼽힌다. 2000년 1월 4일 댈러스 매버릭스를 인수하며 세상에 널리 알려졌고, 독창적 동영상·첨단 기술·매버릭스 ManiAACs 등 특별한 오락 기능을 도입해 홈 관중들의 팬심을 끌어올렸다. 매버릭스 인수 전 인터넷 멀티미디어 스트리밍 선도 업체 Broadcast.com을 공동 설립했으며(1999년 7월 야후에 매각), 전국 시스템 통합 업체 MicroSolutions는 1983년 파트너 마틴 우드웰과 함께 설립해 CompuServe에 매각했다. 현재 HDNet과 HDNet Movies의 기업주이자 회장이며, 파트너 로드 와그너와 함께 랜드마크 극장 체인·매그놀리아 픽처스·매그놀리아 홈 비디오를 공동 소유하고 있다. 2005년에는 영화 상영 4주 전부터 유선·위성으로 미리 시청할 수 있는 주문형 비디오 플랫폼 "Ultra VOD"를 도입하며 극장·TV·DVD 동시 배급 전략을 펼치기도 했다.',
+      ko: '12살 때부터 집집마다 방문하여 쓰레기 봉투를 판매하면서 기업가로서 첫발을 내딛었다. 오늘날 마크는 HDNet·Broadcast.com·MicroSolutions를 설립한 성공적인 기업가이자 투자자이며, Mahalo·JungleCents.com·motionloft.com·Filesanywhere.com·네이키드 피자·140Fire.com 등 신생 업체에 투자해 왔다. 2006년 GQ 매거진 "올해의 인물" 수상자이며 뉴욕타임스 발행 잡지 "Year of Ideas"에 등재된 적이 있고, 케이블과 스포츠 산업 분야에서 가장 영향력 있는 인물 중 하나로 꼽힌다. 2000년 1월 4일 댈러스 매버릭스를 인수하며 세상에 널리 알려졌고, 독창적 동영상·첨단 기술·매버릭스 ManiAACs 등 특별한 오락 기능을 도입해 홈 관중들의 팬심을 끌어올렸다. 매버릭스 인수 전 인터넷 멀티미디어 스트리밍 선도 업체 Broadcast.com을 공동 설립했으며(1999년 7월 야후에 매각), 전국 시스템 통합 업체 MicroSolutions는 1983년 파트너 마틴 우드월과 함께 설립해 CompuServe에 매각했다. 현재 HDNet과 HDNet Movies의 기업주이자 회장이며, 파트너 토드 와그너와 함께 랜드마크 극장 체인·매그놀리아 픽처스·매그놀리아 홈 비디오를 공동 소유하고 있다. 2005년에는 영화 상영 4주 전부터 유선·위성으로 미리 시청할 수 있는 주문형 비디오 플랫폼 "Ultra VOD"를 도입하며 극장·TV·DVD 동시 배급 전략을 펼치기도 했다.',
       en: 'Began his entrepreneurial career at age 12, going door to door selling garbage bags. Today, Mark is the founder and investor behind HDNet, Broadcast.com and MicroSolutions, and backs emerging companies including Mahalo, JungleCents.com, motionloft.com, Filesanywhere.com, Naked Pizza, and 140Fire.com. GQ Magazine\'s "Man of the Year" (2006) and a fixture in the New York Times Magazine\'s "Year in Ideas," he is one of the most influential figures in cable TV and professional sports. Acquired the Dallas Mavericks on January 4, 2000, reinventing the in-arena experience with original video, advanced technology and the Mavericks ManiAACs. Before the Mavericks, co-founded internet streaming pioneer Broadcast.com (sold to Yahoo in July 1999); in 1983, co-founded MicroSolutions with partner Martin Woodall, later sold to CompuServe. Currently owner and chairman of HDNet and HDNet Movies, two of the few independently owned HD TV networks, alongside co-owning the Landmark Theatres chain, Magnolia Pictures and Magnolia Home Video with partner Todd Wagner. In 2005, introduced the breakthrough "Ultra VOD" platform, releasing films simultaneously in theaters, on HD cable/satellite and on DVD.',
     },
   },
@@ -662,8 +662,8 @@ export const boardOfAdvisors: Advisor[] = [
     affiliation: 'SparkLabs Korea',
     photo: '/team/advisors/tom-peters.jpg',
     bio: {
-      ko: '"경제학자들의 스승"이라 불리는 경영 사상가. 로스앤젤레스 타임지는 그를 "포스트모던 기업의 아버지"라 칭했고, 포춘지는 "우리는 톰 피터스의 세계에 살고 있다"라고 표현했다. 로버트 워터맨과 공동 집필한 첫 번째 책 『기업의 조건(In Search of Excellence)』은 1982년 출간 즉시 베스트셀러에 올랐으며, NPR은 이 책을 20세기 3대 경영서 중 하나로 꼽았다. 이어 『초우량 기업에 대한 열정』, 『경영혁명』, 『해방경영』, 『톰 피터스 세미나』, 『경영 창조』, 『혁신 경영』, 『자신을 브랜드화하는 50가지 방법』, 『나의 일은 프로젝트다』, 『우리는 프로젝트로 일한다』 등 국내외 베스트셀러를 다수 집필했고, 『미래를 경영하라!』에서는 리더십·디자인·트렌드·재능을 다뤘다. 연 50회 이상 글로벌 세미나 강연자로 활동 중이다. 코넬대 졸업 후 스탠포드 MBA를 마쳤으며, 백악관 약물남용방지 자문위원, 맥킨지 앤 컴퍼니 파트너, 4년간 미 해군 장교(베트남전 2차 참전)로 복무했다. 가족과 함께 버몬트에 거주한다.',
-      en: 'One of the foundational voices of modern management thought — "the father of the post-modern corporation," per the LA Times; Fortune wrote "we live in Tom Peters\' world." His 1982 book "In Search of Excellence," co-authored with Robert Waterman, was an immediate bestseller and was named by NPR as one of the three most important management books of the 20th century. Author of many subsequent bestsellers including "A Passion for Excellence," "Liberation Management," "The Tom Peters Seminar," "The Pursuit of Wow!," "The Circle of Innovation," "The Brand You 50," "The Project 50," and "Re-imagine!" Delivers 50+ global keynotes per year. Cornell and Stanford MBA; former White House advisor on drug abuse prevention, McKinsey partner, and US Navy officer (two tours in Vietnam). Lives in Vermont with his family.',
+      ko: '"경제학자들의 스승"이라 불리는 경영 사상가. 로스앤젤레스 타임지는 그를 "포스트모던 기업의 아버지"라 칭했고, 포춘지는 "우리는 톰 피터스의 세계에 살고 있다"라고 표현했다. 로버트 워터맨과 공동 집필한 첫 번째 책 『기업의 조건(In Search of Excellence)』은 1982년 출간 즉시 베스트셀러에 올랐으며, NPR은 이 책을 20세기 3대 경영서 중 하나로 꼽았다. 이어 『초우량 기업에 대한 열정』, 『경영혁명』, 『해방경영』, 『톰 피터스 세미나』, 『경영 창조』, 『혁신 경영』, 『자신을 브랜드화하는 50가지 방법』, 『나의 일은 프로젝트다』, 『우리는 프로페셔널 팀이다』 등 국내외 베스트셀러를 다수 집필했고, 『미래를 경영하라!』에서는 리더십·디자인·트렌드·재능을 다뤘다. 연 50회 이상 글로벌 세미나 강연자로 활동 중이다. 코넬과 스탠포드 대학을 졸업했으며, 백악관 약물남용방지 자문위원과 맥킨지 앤 컴퍼니 파트너로 일했고, 4년간 해군으로 복무하며 베트남전에 두 차례 참전했다. 가족과 함께 버몬트에 거주한다.',
+      en: 'One of the foundational voices of modern management thought — "the father of the post-modern corporation," per the LA Times; Fortune wrote "we live in Tom Peters\' world." His 1982 book "In Search of Excellence," co-authored with Robert Waterman, was an immediate bestseller and was named by NPR as one of the three most important management books of the 20th century. Author of many subsequent bestsellers including "A Passion for Excellence," "Liberation Management," "The Tom Peters Seminar," "The Pursuit of Wow!," "The Circle of Innovation," "The Brand You 50," "The Project 50," and "Re-imagine!" Delivers 50+ global keynotes per year. Graduate of Cornell and Stanford; former White House advisor on drug abuse prevention and McKinsey partner; served four years in the Navy, including two tours in Vietnam. Lives in Vermont with his family.',
     },
   },
 ];
@@ -679,8 +679,8 @@ export const fundAdvisors: Advisor[] = [
     affiliation: 'SparkLabs Korea',
     photo: '/team/advisors/soon-hoon-bae.jpg',
     bio: {
-      ko: '경영학자이자 S&T 중공업 회장. 경기고와 서울대 기계공학과를 졸업한 뒤 미국 MIT에서 공학박사 학위를 받았고, 미국 BorgWarner Corporation 엔지니어로 사회에 첫 발을 디뎠다. 이후 한국과학기술원 조교수를 거쳐 대우전자 사장·회장, 대우엔지니어링·대우조선 부사장 등 대우그룹 계열사 경영진으로 근무했다. 1998년 제44대 정보통신부 장관을 역임했고 2003년부터 대통령직속 정책기획위원회 동북아경제중심추진위원장을 지냈다. 1999~2008년 KAIST 특훈초빙교수(종신직위)로 재직하며 2006~2008년 KAIST 서울부총장 겸 경영대학원장을, 2009~2011년 국립현대미술관 관장을 역임했다. 1988년 철탑산업훈장, 1989년 대한민국 과학기술상, 1993년 대한민국 경영인상과 프랑스 레종 도뇌르 훈장을 수훈했고, 제8회 인물대상 정보통신대상·대한민국 창조 경영 훈장도 받았다. 제우스 코어퍼레이션·SJ존슨 등의 사외이사로 활동했으며 모니터그룹·CVC·맥쿼리그룹 등 다양한 기업의 고문으로도 활동하였다.',
-      en: 'Chairman of S&T Heavy Industries. Graduated from Kyunggi High School and Seoul National University in Mechanical Engineering, with a PhD from MIT. Began his career as an engineer at BorgWarner Corporation in the US. Later held academic and executive posts including Assistant Professor at KAIST, CEO & Chairman of Daewoo Electronics, and Vice Chairman of Daewoo Engineering and Daewoo Shipbuilding. Served as the 44th Minister of Information and Communications in 1998 and led the Northeast Asia Economic Hub Committee under the Presidential Commission on Policy Planning from 2003. Distinguished Visiting Professor at KAIST (1999–2008) and Vice President of KAIST Seoul / Dean of the KAIST Business School (2006–2008); Director General of the National Museum of Modern and Contemporary Art, Korea (2009–2011). Recipient of the Iron Tower Order of Industrial Service Merit (1988), Korea Science and Technology Award (1989), Korea Management Award (1993) and France\'s Legion of Honour. Has served on the boards of Zeus Corporation and SC Johnson, and advised Monitor Group, CVC and Macquarie.',
+      ko: '경영학자이자 S&T 중공업 회장. 경기고와 서울대 기계공학과를 졸업한 뒤 미국 MIT에서 공학박사 학위를 받았고, 미국 BorgWarner Corporation 엔지니어로 사회에 첫 발을 디뎠다. 이후 한국과학기술원 조교수를 거쳐 대우전자 사장·회장, 대우엔지니어링·대우조선 부사장 등 대우그룹 계열사 경영진으로 근무했다. 1998년 제4대 정보통신부 장관을 역임했고 2003년부터 대통령자문 정책기획위원회 동북아경제중심추진위원장을 지냈다. 1999~2008년 KAIST 특훈초빙교수(종신직위)로 재직하며 2006~2008년 KAIST 서울부총장 겸 경영대학원장을, 2009~2011년 국립현대미술관 관장을 역임했다. 1988년 철탑산업훈장, 1989년 대한민국 과학기술상, 1993년 대한민국 경영인상과 프랑스 레종 도뇌르 훈장을 수훈했고, 제8회 인물대상 정보통신대상·청조근정훈장도 받았다. 제우스 코어퍼레이션·SJ존슨 등의 사외이사로 활동했으며 모니터그룹·CVC·맥쿼리그룹 등 다양한 기업의 고문으로도 활동하였다.',
+      en: 'Chairman of S&T Heavy Industries. Graduated from Kyunggi High School and Seoul National University in Mechanical Engineering, with a PhD from MIT. Began his career as an engineer at BorgWarner Corporation in the US. Later held academic and executive posts including Assistant Professor at KAIST, President and Chairman of Daewoo Electronics, and Vice President of Daewoo Engineering and Daewoo Shipbuilding. Served as the 4th Minister of Information and Communication in 1998 and chaired the Northeast Asian Economic Hub Promotion Committee under the Presidential Advisory Policy Planning Committee from 2003. Distinguished Visiting Professor at KAIST (1999–2008) and Vice President of KAIST Seoul / Dean of the KAIST Business School (2006–2008); Director General of the National Museum of Modern and Contemporary Art, Korea (2009–2011). Recipient of the Iron Tower Order of Industrial Service Merit (1988), Korea Science and Technology Award (1989), Korea Business Leader Award (1993) and France\'s Legion of Honour. Has served on the boards of Zeus Corporation and SC Johnson, and advised Monitor Group, CVC and Macquarie.',
     },
   },
   {
@@ -729,8 +729,8 @@ export const fundAdvisors: Advisor[] = [
     affiliation: 'SparkLabs Korea',
     photo: '/team/advisors/yul-kwon.jpg',
     bio: {
-      ko: 'IT·법률·정책·중소기업 및 미디어 등 다양한 분야에서 커리어를 쌓았다. Facebook(현 수석 프라이버시 담당)과 구글, McKinsey, Venture Law Group, Harris, Wiltshire & Grannis에서 근무한 경험이 있으며, 캘리포니아 북부 개발 담당자로 여러 스타트업을 운영했다. 뿐만 아니라 FCC Consumer & Governmental Affairs Bureau, FBI Academy 감사, 미국 상원위원회 법률상담가 및 항소심 법률서기 등 다양한 정부기관에서 일한 경험이 있다. 2011~2013년 PBS 시리즈 『America Revealed』 호스트, KCETLink의 주간 뉴스 프로그램 LinkAsia 앵커로 활동했으며, 디스커버리 채널과 스미스소니언 채널의 다큐멘터리 호스트이자 CNN의 특별 통신원으로도 활약했다. 2006년에는 CBS 리얼리티 쇼 『Survivor』에서 첫 아시아계 우승자가 되었으며, VIBE Magazine의 연간 특별호 「권력을 가진 사람들」, People지의 「세상에서 가장 섹시한 남자」 및 Entrepreneur Magazine 등에 소개되었다. 스탠포드 대학교에서 Symbolic Systems 학사학위를 Phi Beta Kappa로 졸업했으며, 예일 법대에서 예일 법잡지 편집위원으로 활동하며 석사과정을 이수했다.',
-      en: 'Built a career across IT, law, policy, small business and media. Currently Director of Product Management at Facebook (leading privacy); previously at Google, McKinsey, Venture Law Group, and Harris, Wiltshire & Grannis, and ran several startups in Northern California. Public-sector experience includes the FCC Consumer & Governmental Affairs Bureau, the FBI Academy, counsel to a US Senate committee, and appellate law clerking. Host of the PBS series "America Revealed" (2011–2013) and anchor of KCETLink\'s LinkAsia, plus documentary host on the Discovery and Smithsonian channels and a CNN contributor. Won CBS\'s "Survivor" in 2006 as the first Asian-American winner, and was featured in VIBE Magazine\'s "Power Issue," People\'s "Sexiest Men Alive," and Entrepreneur Magazine. BA in Symbolic Systems from Stanford (Phi Beta Kappa); JD from Yale Law School, where he served on the Yale Law Journal.',
+      ko: 'IT·법률·정책·중소기업 및 미디어 등 다양한 분야에서 커리어를 쌓았다. Facebook(현 수석 프라이버시 담당)과 구글, McKinsey, Venture Law Group, Harris, Wiltshire & Grannis에서 근무한 경험이 있으며, 레드 망고의 캘리포니아주 북부 개발 담당자로 여러 스토어를 운영했다. 뿐만 아니라 FCC Consumer & Governmental Affairs Bureau, FBI Academy 강사, 미국 상원위원회 법률상담가 및 항소심 법률서기 등 다양한 정부기관에서 일한 경험이 있다. 2011~2013년 PBS 시리즈 『America Revealed』 호스트, KCETLink의 주간 뉴스 프로그램 LinkAsia 앵커로 활동했으며, 디스커버리 채널과 스미스소니언 채널의 다큐멘터리 호스트이자 CNN의 특별 통신원으로도 활약했다. 2006년에는 CBS 리얼리티 쇼 『Survivor』에서 첫 아시아계 우승자가 되었으며, VIBE Magazine의 연간 특별호 「권력을 가진 사람들」, People지의 「세상에서 가장 섹시한 남자」 및 Entrepreneur Magazine 등에 소개되었다. 스탠포드 대학교에서 Symbolic Systems 학사학위를 Phi Beta Kappa로 졸업했으며, 예일 법대에서 예일 법잡지 편집위원으로 활동하며 석사과정을 이수했다.',
+      en: 'Built a career across IT, law, policy, small business and media. Currently Director of Product Management at Facebook (leading privacy); previously at Google, McKinsey, Venture Law Group, and Harris, Wiltshire & Grannis, and operated several stores as Red Mango\'s Northern California development manager. Public-sector experience includes the FCC Consumer & Governmental Affairs Bureau, instructing at the FBI Academy, serving as legal counsel for the US Senate, and clerking at an appellate court. Host of the PBS series "America Revealed" (2011–2013) and anchor of KCETLink\'s LinkAsia, plus documentary host on the Discovery and Smithsonian channels and a CNN contributor. Won CBS\'s "Survivor" in 2006 as the first Asian-American winner, and was featured in VIBE Magazine\'s "Power Issue," People\'s "Sexiest Men Alive," and Entrepreneur Magazine. BA in Symbolic Systems from Stanford (Phi Beta Kappa); graduate degree from Yale Law School, where he served as an editor of the Yale Law Journal.',
     },
   },
   {
@@ -750,7 +750,7 @@ export const fundAdvisors: Advisor[] = [
 ];
 
 // ---------------------------------------------------------------------------
-// Featured Advisors (글로벌 네트워크 하이라이트 — 150+ 중 선별)
+// Featured Advisors (글로벌 네트워크 하이라이트)
 // ---------------------------------------------------------------------------
 export const featuredAdvisors: Advisor[] = [
   {

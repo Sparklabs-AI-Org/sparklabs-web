@@ -57,7 +57,7 @@ export default async function ContactPage({
               const accent = accents[i % accents.length];
               return (
                 <article
-                  key={c.email}
+                  key={c.title}
                   className="card-light flex flex-col gap-4 p-8"
                 >
                   <div className="flex items-start justify-between gap-4">
@@ -308,7 +308,7 @@ const content = {
     eyebrow: 'Contact',
     heroTitle: '필요한 곳에 가장 빠르게 닿을 수 있도록, 목적별 채널을 정리했습니다.',
     heroSubcopy:
-      '창업가·파트너·기자·투자자까지 — 각 용건에 맞는 담당팀이 직접 회신드립니다. 이메일 주소는 모두 실제 담당자 메일박스로 연결됩니다.',
+      '창업가·파트너·기자·투자자까지 — 각 용건에 맞는 담당팀이 직접 회신드립니다.',
 
     channelsEyebrow: 'Reach Us',
     channelsTitle: '용건에 맞는 채널로 연락주세요.',
@@ -318,28 +318,28 @@ const content = {
       {
         title: '창업가 지원',
         body: 'Batch · Partnership · Spark Claw 프로그램 지원, 투자 문의, 포트폴리오사 관련 문의.',
-        email: 'apply@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Founders',
         responseTime: '영업일 2일 이내',
       },
       {
         title: '파트너십 · 오픈이노베이션',
         body: '기업 · 정부 · 대학의 오픈이노베이션 프로그램 공동 운영, 전략적 파트너십, LP 문의.',
-        email: 'partnership@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Organizations',
         responseTime: '영업일 1일 이내',
       },
       {
         title: '언론 · 미디어',
         body: '보도자료 배포, 인터뷰 요청, 미디어 컨퍼런스 · 이벤트 취재 문의.',
-        email: 'press@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Press',
         responseTime: '당일 회신',
       },
       {
         title: '일반 문의',
         body: '위 카테고리에 해당하지 않는 모든 문의. 적절한 담당팀으로 안내해드립니다.',
-        email: 'hello@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'General',
         responseTime: '영업일 2일 이내',
       },
@@ -394,7 +394,7 @@ const content = {
     eyebrow: 'Contact',
     heroTitle: 'Channels mapped to what you actually need — get to the right team, fast.',
     heroSubcopy:
-      'Founders, partners, press, investors — each inquiry lands directly with the team that handles it. All emails route to real inboxes staffed by the relevant owners.',
+      'Founders, partners, press, investors — each inquiry lands directly with the team that handles it.',
 
     channelsEyebrow: 'Reach Us',
     channelsTitle: 'Pick the right channel for your need.',
@@ -404,28 +404,28 @@ const content = {
       {
         title: 'For Founders',
         body: 'Program applications (Batch · Partnership · Spark Claw), investment inquiries, and portfolio-company questions.',
-        email: 'apply@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Founders',
         responseTime: 'Within 2 business days',
       },
       {
         title: 'Partnership & Open Innovation',
         body: 'Co-operating innovation programs with corporates, governments, universities. Strategic partnerships. LP inquiries.',
-        email: 'partnership@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Organizations',
         responseTime: 'Within 1 business day',
       },
       {
         title: 'Press & Media',
         body: 'Press releases, interview requests, event and conference coverage.',
-        email: 'press@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'For Press',
         responseTime: 'Same-day reply',
       },
       {
         title: 'General Inquiries',
         body: 'Anything that doesn\u2019t fit the categories above. We\u2019ll route you to the right team.',
-        email: 'hello@sparklabs.co.kr',
+        email: 'info@sparklabs.co.kr',
         tag: 'General',
         responseTime: 'Within 2 business days',
       },

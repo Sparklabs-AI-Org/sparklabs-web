@@ -43,7 +43,7 @@ export default async function PartnershipProgramPage({
 
           <div className="mt-10 flex flex-wrap gap-3">
             <a
-              href="mailto:partnership@sparklabs.co.kr"
+              href="mailto:info@sparklabs.co.kr"
               className="inline-flex items-center border border-white bg-white px-7 py-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-spark-pink hover:bg-spark-pink hover:text-white"
             >
               {copy.ctaCollaborate}
@@ -239,7 +239,7 @@ export default async function PartnershipProgramPage({
               </p>
             </div>
             <a
-              href="mailto:partnership@sparklabs.co.kr"
+              href="mailto:info@sparklabs.co.kr"
               className="inline-flex items-center border border-white bg-white px-7 py-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-spark-pink hover:bg-spark-pink hover:text-white"
             >
               {copy.ctaCollaborate}
@@ -257,7 +257,7 @@ const content = {
     heroTitle:
       '기업·정부·대학과 함께 만드는, 오픈 이노베이션 파트너십 프로그램.',
     heroSubcopy:
-      '단일한 표준 프로그램이 아니라, 파트너사의 혁신 목표에 맞춰 스파크랩이 공동 설계·운영하는 맞춤형 액셀러레이션. 글로벌 기술 기업부터 정부 부처, 대학까지 50+ 파트너와 프로그램을 운영해왔습니다.',
+      '단일한 표준 프로그램이 아니라, 파트너사의 혁신 목표에 맞춰 스파크랩이 공동 설계·운영하는 맞춤형 액셀러레이션. 글로벌 기술 기업부터 정부 부처, 대학까지 다양한 파트너와 프로그램을 운영해왔습니다.',
     ctaCollaborate: 'Collaborate with Us',
     ctaBatch: 'Batch Program 보기',
 
@@ -355,13 +355,11 @@ const content = {
           'Google for Startups',
           'Mercedes-Benz',
           'Meta',
-          'Salesforce',
-          'AWS',
         ],
       },
       {
         label: 'Korean Conglomerates',
-        names: ['Samsung', 'LG', 'SK', 'Hyundai', 'KB Financial Group'],
+        names: ['Samsung', 'LG', 'SK'],
       },
       {
         label: 'Government & Academia',
@@ -384,7 +382,7 @@ const content = {
     heroTitle:
       'Open-innovation programs we co-design with corporates, governments and universities.',
     heroSubcopy:
-      'Not a single templated program — each partnership is custom-built around your innovation goals and powered by SparkLabs\' global network. We have co-run programs with 50+ partners over the past decade.',
+      'Not a single templated program — each partnership is custom-built around your innovation goals and powered by SparkLabs\' global network. We have co-run programs with global technology companies, government bodies, and universities.',
     ctaCollaborate: 'Collaborate with Us',
     ctaBatch: 'View Batch Program',
 
@@ -483,13 +481,11 @@ const content = {
           'Google for Startups',
           'Mercedes-Benz',
           'Meta',
-          'Salesforce',
-          'AWS',
         ],
       },
       {
         label: 'Korean Conglomerates',
-        names: ['Samsung', 'LG', 'SK', 'Hyundai', 'KB Financial Group'],
+        names: ['Samsung', 'LG', 'SK'],
       },
       {
         label: 'Government & Academia',

@@ -90,7 +90,7 @@ const content = {
     exploreEyebrow: 'Explore',
     exploreTitle: '포트폴리오 탐색',
     exploreNote:
-      '대표 기업 {n}개의 미리보기입니다. 전체 DB는 향후 확장됩니다.',
+      '대표 기업 {n}개의 미리보기입니다.',
     explorer: {
       searchPlaceholder: '회사명·키워드 검색',
       allCategories: '전체 카테고리',
@@ -113,7 +113,7 @@ const content = {
     exploreEyebrow: 'Explore',
     exploreTitle: 'Browse the portfolio',
     exploreNote:
-      'A preview of {n} flagship companies. The full database will expand over time.',
+      'A preview of {n} flagship companies.',
     explorer: {
       searchPlaceholder: 'Search by company or keyword',
       allCategories: 'All categories',

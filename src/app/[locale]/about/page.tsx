@@ -161,7 +161,7 @@ const content = {
       },
       {
         title: 'AI-First Investment Focus',
-        body: 'OpenAI·Anthropic·Perplexity·xAI·Groq 등 글로벌 AI 리더와 한국 AI 주역에 투자. $50M AIM AI Fund 운영.',
+        body: 'OpenAI·Anthropic·Perplexity·xAI·Groq 등 글로벌 AI 리더와 한국 AI 주역에 투자. 스파크랩 사우디아라비아는 사우디 정부와 $50M AIM AI Fund를 공동 운용.',
       },
       {
         title: 'Six Continents, One Ecosystem',
@@ -191,7 +191,7 @@ const content = {
       { date: '2023.07', title: 'SparkBioLabs 런칭', body: '바이오·헬스케어 전문 액셀러레이터로 영역 확장.' },
       { date: '2024.09', title: 'Yonsei Biohealth Tech Holdings MOU 체결' },
       { date: '2024.10', title: 'SNU Biomedical Research Institute MOU 체결' },
-      { date: '2024.09', title: '$50M AIM AI Fund 결성', body: 'AI-First 액셀러레이터로서 글로벌 AI 리더와 한국 AI 생태계에 대한 베팅 가속.' },
+      { date: '2024.09', title: '$50M AIM AI Fund 결성', body: '스파크랩 사우디아라비아가 사우디 정부와 공동 운용하는 5,000만 달러 규모 펀드.' },
       { date: '2024.09', title: '사우디 AIM-X 1기 출범', body: 'NTDP·SDAIA·KAUST와 공동으로 AI 스타트업 14개사 선발. Saudi Vision 2030 연계.' },
       { date: '2025.09', title: 'SparkLabs Partners 경상북도 지사 개소', body: '한동대학교 캠퍼스 내 지역 거점 확장. 포항 AI·바이오 생태계 구축 시작.' },
       { date: '2026.02', title: 'SparkLabs KSU Fund I ($20M) 출범', body: 'King Saud University·Riyadh Valley Company와 공동 조성.' },
@@ -221,7 +221,7 @@ const content = {
       },
       {
         title: 'AI-First Investment Focus',
-        body: 'From OpenAI, Anthropic, Perplexity, xAI and Groq to Korea\'s AI leaders. Backed by a $50M AIM AI Fund.',
+        body: 'From OpenAI, Anthropic, Perplexity, xAI and Groq to Korea\'s AI leaders. SparkLabs Saudi Arabia runs the $50M AIM AI Fund jointly with the Saudi government.',
       },
       {
         title: 'Six Continents, One Ecosystem',
@@ -251,7 +251,7 @@ const content = {
       { date: 'Jul 2023', title: 'Launched SparkBioLabs', body: 'Expanded into bio and healthcare as a specialized accelerator arm.' },
       { date: 'Sep 2024', title: 'MOU with Yonsei Biohealth Tech Holdings' },
       { date: 'Oct 2024', title: 'MOU with SNU Biomedical Research Institute' },
-      { date: 'Sep 2024', title: '$50M AIM AI Fund established', body: 'Deepening AI-First conviction across global AI leaders and Korea\'s AI ecosystem.' },
+      { date: 'Sep 2024', title: '$50M AIM AI Fund established', body: 'A USD 50M fund that SparkLabs Saudi Arabia runs jointly with the Saudi government.' },
       { date: 'Sep 2024', title: 'Saudi AIM-X Cohort 1 launched', body: 'Selected 14 AI startups together with NTDP, SDAIA, and KAUST — aligned with Saudi Vision 2030.' },
       { date: 'Sep 2025', title: 'SparkLabs Partners Gyeongbuk branch opened', body: 'Regional hub at Handong Global University kicks off the Pohang AI & bio ecosystem initiative.' },
       { date: 'Feb 2026', title: 'SparkLabs KSU Fund I ($20M) launched', body: 'Co-established with King Saud University and Riyadh Valley Company.' },

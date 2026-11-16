@@ -55,22 +55,20 @@ export const entityDetails: Record<string, EntityDetail> = {
   korea: {
     slug: 'korea',
     story: {
-      ko: '스파크랩 Korea는 2013년 이한주·김호민·버나드 문 세 명의 창업가 출신 파트너가 공동 창업한 한국 대표 액셀러레이터입니다. 연 2회 개최되는 Demo Day는 아시아 최대 규모로, 글로벌 투자자와 창업가가 한자리에 모이는 자리입니다.\n\n서울 강남 Maru180을 거점으로 AI · SaaS · 딥테크 중심 330+ 포트폴리오를 운영하며, Vint Cerf, Mark Cuban, Tom Peters 등 150+ 글로벌 어드바이저 네트워크를 통해 포트폴리오사의 글로벌 확장을 지원합니다. TIPS · 시드 TIPS 운영사로도 선정되어 국내 창업 생태계의 핵심 인프라 역할을 하고 있습니다.',
-      en: "SparkLabs Korea was co-founded in 2013 by three founder-partners — HanJoo Lee, Jimmy Kim, and Bernard Moon — as Korea's flagship accelerator. Our biannual Demo Day is one of Asia's largest, bringing global investors and founders into one room twice a year.\n\nBased at Maru180 in Seoul's Gangnam startup cluster, we operate a 330+ portfolio focused on AI, SaaS, and deep-tech, supported by a 150+ global advisor network including Vint Cerf, Mark Cuban, and Tom Peters. As an official TIPS and Seed TIPS operator, SparkLabs Korea is a core pillar of the country's startup ecosystem.",
+      ko: '스파크랩 Korea는 2013년 이한주·김호민·버나드 문 세 명의 창업가 출신 파트너가 공동 창업한 한국 대표 액셀러레이터입니다. 연 2회 개최되는 Demo Day는 아시아 최대 규모로, 글로벌 투자자와 창업가가 한자리에 모이는 자리입니다.\n\n서울 강남 Maru180을 거점으로 AI · SaaS · 딥테크 중심 330+ 포트폴리오를 운영하며, Vint Cerf, Mark Cuban, Tom Peters 등 글로벌 어드바이저 네트워크를 통해 포트폴리오사의 글로벌 확장을 지원합니다. TIPS · 시드 TIPS 운영사로도 선정되어 국내 창업 생태계의 핵심 인프라 역할을 하고 있습니다.',
+      en: "SparkLabs Korea was co-founded in 2013 by three founder-partners — HanJoo Lee, Jimmy Kim, and Bernard Moon — as Korea's flagship accelerator. Our biannual Demo Day is one of Asia's largest, bringing global investors and founders into one room twice a year.\n\nBased at Maru180 in Seoul's Gangnam startup cluster, we operate a 330+ portfolio focused on AI, SaaS, and deep-tech, supported by a global advisor network including Vint Cerf, Mark Cuban, and Tom Peters. As an official TIPS and Seed TIPS operator, SparkLabs Korea is a core pillar of the country's startup ecosystem.",
     },
     stats: [
       { value: '330+', label: { ko: '포트폴리오', en: 'Portfolio companies' } },
-      { value: '150+', label: { ko: '글로벌 어드바이저', en: 'Global advisors' } },
       { value: '22+', label: { ko: '배치 운영', en: 'Batches run' } },
-      { value: '$75K', label: { ko: '배치 시드 투자', en: 'Seed check per team' } },
     ],
     leaders: [
       {
         name: 'Jimmy Kim',
         role: { ko: '공동 창업자 · Partner', en: 'Co-founder & Partner' },
         bio: {
-          ko: '넥슨 포탈 본부장과 넥슨 개발 자회사 넥슨노바 대표를 지낸 시리얼 앙트러프러너. Studio Ex(디즈니 인수) 초기 투자자.',
-          en: 'Serial entrepreneur. Former head of Nexon\'s portal and CEO of Nexonova, Nexon\'s game development subsidiary; founding investor in Studio Ex (acquired by Disney).',
+          ko: '넥슨 포탈 본부장과 넥슨 개발 자회사 넥슨노바 대표를 지낸 시리얼 앙트러프러너. Studio Ex(디즈니 인수) 공동 설립자.',
+          en: 'Serial entrepreneur. Former head of Nexon\'s portal and CEO of Nexonova, Nexon\'s game development subsidiary; co-founder of Studio Ex (acquired by Disney).',
         },
       },
       {
@@ -83,22 +81,22 @@ export const entityDetails: Record<string, EntityDetail> = {
       },
       {
         name: 'John Park',
-        role: { ko: 'Partner, 후속 투자 · 글로벌 확장', en: 'Partner, Follow-on & Global Expansion' },
+        role: { ko: 'Partner', en: 'Partner' },
       },
     ],
     programs: [
       {
         title: { ko: 'Batch Program (22기+)', en: 'Batch Program (22+ cohorts)' },
         body: {
-          ko: '연 2회 운영되는 22주 액셀러레이팅 프로그램. 팀당 약 $75K 시드 투자 · 6% equity · Maru180 오피스 · 멘토링 · 글로벌 어드바이저 연결.',
-          en: 'A 22-week accelerator that runs twice a year. Includes a ~$75K seed check for 6% equity, office at Maru180, structured mentoring, and introductions to our global advisor network.',
+          ko: '연 2회 운영되는 22주 액셀러레이팅 프로그램. 시드 투자(6% equity) · Maru180 오피스 · 멘토링 · 글로벌 어드바이저 연결.',
+          en: 'A 22-week accelerator that runs twice a year. Includes a seed investment for 6% equity, office at Maru180, structured mentoring, and introductions to our global advisor network.',
         },
       },
       {
         title: { ko: 'SparkLabs Demo Day', en: 'SparkLabs Demo Day' },
         body: {
-          ko: '4월과 11월에 개최되는 아시아 최대 규모 데모데이. 매회 수백 명의 글로벌 투자자가 참석해 포트폴리오사의 라운드 조달을 가속화.',
-          en: 'Held in April and November, one of Asia\'s largest demo days. Hundreds of global investors attend each edition to back SparkLabs portfolio rounds.',
+          ko: '아시아 최대 규모 데모데이. 매회 수백 명의 글로벌 투자자가 참석해 포트폴리오사의 라운드 조달을 가속화.',
+          en: 'One of Asia\'s largest demo days. Hundreds of global investors attend each edition to back SparkLabs portfolio rounds.',
         },
       },
       {
@@ -303,10 +301,6 @@ export const entityDetails: Record<string, EntityDetail> = {
       {
         date: '2012.12',
         title: { ko: 'SparkLabs Group 결성', en: 'SparkLabs Group founded' },
-      },
-      {
-        date: '2016',
-        title: { ko: 'OpenAI 초기 투자', en: 'Early position in OpenAI' },
       },
       {
         date: '2024.09',

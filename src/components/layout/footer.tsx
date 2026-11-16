@@ -134,8 +134,8 @@ export async function Footer({ locale }: { locale: string }) {
               </a>
             </li>
             <li>
-              <a href="mailto:hello@sparklabs.co.kr" className={colLink}>
-                hello@sparklabs.co.kr
+              <a href="mailto:info@sparklabs.co.kr" className={colLink}>
+                info@sparklabs.co.kr
               </a>
             </li>
           </ul>

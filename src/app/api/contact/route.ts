@@ -12,10 +12,10 @@ export const runtime = 'nodejs';
  *   RESEND_API_KEY
  *   CONTACT_FROM_EMAIL          (예: notifications@sparklabs.co.kr)
  *   CONTACT_INBOX_EMAIL         (fallback 수신함)
- *   CONTACT_INBOX_FOUNDERS      (apply@sparklabs.co.kr)
- *   CONTACT_INBOX_PARTNERSHIP   (partnership@sparklabs.co.kr)
- *   CONTACT_INBOX_PRESS         (press@sparklabs.co.kr)
- *   CONTACT_INBOX_GENERAL       (hello@sparklabs.co.kr)
+ *   CONTACT_INBOX_FOUNDERS      (예: info@sparklabs.co.kr)
+ *   CONTACT_INBOX_PARTNERSHIP   (예: info@sparklabs.co.kr)
+ *   CONTACT_INBOX_PRESS         (예: info@sparklabs.co.kr)
+ *   CONTACT_INBOX_GENERAL       (예: info@sparklabs.co.kr)
  *   NOTION_TOKEN
  *   NOTION_CONTACT_DATABASE_ID
  */
@@ -49,7 +49,7 @@ function routeInbox(category: Category): string {
     general: process.env.CONTACT_INBOX_GENERAL,
   };
   return (
-    map[category] || process.env.CONTACT_INBOX_EMAIL || 'hello@sparklabs.co.kr'
+    map[category] || process.env.CONTACT_INBOX_EMAIL || 'info@sparklabs.co.kr'
   );
 }
 

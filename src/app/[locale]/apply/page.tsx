@@ -220,7 +220,7 @@ export default async function ApplyPage({
             </div>
             <div className="flex flex-wrap gap-3 md:justify-end">
               <a
-                href="mailto:apply@sparklabs.co.kr"
+                href="mailto:info@sparklabs.co.kr"
                 className="inline-flex items-center border border-white bg-white px-7 py-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-spark-pink hover:bg-spark-pink hover:text-white"
               >
                 {copy.helpCta}
@@ -260,9 +260,8 @@ const content = {
         bullets: [
           '팀당 최대 ₩300M Seed 투자',
           '22주 프로그램 + 데모데이',
-          '글로벌 500+ 투자자 네트워크 연결',
         ],
-        nextIntake: '분기별 상시',
+        nextIntake: '매년 4월 · 9월 접수',
         cta: 'Batch 프로그램 살펴보기',
         href: '/ko/programs/batch',
       },
@@ -343,7 +342,7 @@ const content = {
     helpTitle: '어떤 프로그램이 맞을지 모르겠다면?',
     helpBody:
       '궁금한 점은 지원 담당팀에 직접 물어보세요. 한 줄 이메일이면 충분합니다 — 팀 상황을 간단히 알려주시면 적합한 트랙을 안내드립니다.',
-    helpCta: 'apply@sparklabs.co.kr',
+    helpCta: 'info@sparklabs.co.kr',
     helpContact: 'Contact 채널 보기',
   },
   en: {
@@ -366,9 +365,8 @@ const content = {
         bullets: [
           'Up to KRW 300M seed per team',
           '22-week program + Demo Day',
-          'Access to 500+ global investors',
         ],
-        nextIntake: 'Rolling · quarterly selection',
+        nextIntake: 'Applications every April and September',
         cta: 'Explore Batch Program',
         href: '/en/programs/batch',
       },
@@ -449,7 +447,7 @@ const content = {
     helpTitle: 'Not sure which one fits?',
     helpBody:
       'Just ask. One-line email is plenty — share a quick read on where your team is, and we\u2019ll point you to the right track.',
-    helpCta: 'apply@sparklabs.co.kr',
+    helpCta: 'info@sparklabs.co.kr',
     helpContact: 'See contact channels',
   },
 } as const;

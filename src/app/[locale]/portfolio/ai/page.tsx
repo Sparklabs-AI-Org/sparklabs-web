@@ -43,10 +43,9 @@ export default async function AiPortfolioPage({
             {copy.heroSubcopy}
           </p>
 
-          <div className="mt-10 grid gap-4 sm:grid-cols-3 max-w-2xl">
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 max-w-2xl">
             <FundCard title={copy.fundTitle1} value="$50M" subtitle={copy.fundSub1} />
             <FundCard title={copy.fundTitle2} value="5" subtitle={copy.fundSub2} />
-            <FundCard title={copy.fundTitle3} value="2013" subtitle={copy.fundSub3} />
           </div>
         </div>
       </section>
@@ -165,13 +164,11 @@ const content = {
     eyebrow: 'AI Portfolio · Strategic Focus',
     heroTitle: 'AI 시대의 리더에 가장 일찍 베팅해 왔습니다.',
     heroSubcopy:
-      'OpenAI·Anthropic·Perplexity·xAI·Groq — 스파크랩은 글로벌 AI 리더에 초기부터 투자해왔고, $50M AIM AI Fund로 한국 AI 주역까지 베팅을 이어갑니다.',
+      'OpenAI·Anthropic·Perplexity·xAI·Groq — 스파크랩은 글로벌 AI 리더부터 국내 초기 AI 기업까지 투자해 왔습니다. 스파크랩 사우디아라비아는 사우디 정부와 5,000만 달러 규모의 AIM AI Fund를 공동 운용합니다.',
     fundTitle1: 'AIM AI Fund',
-    fundSub1: '한국 AI 기업 집중 투자',
+    fundSub1: '스파크랩 사우디아라비아가 사우디 정부와 공동 운용',
     fundTitle2: 'Global AI Leaders',
     fundSub2: 'OpenAI·Anthropic·Perplexity·xAI·Groq',
-    fundTitle3: 'AI Bets Since',
-    fundSub3: '설립 첫해부터 AI 베팅',
     globalEyebrow: 'Global AI Leaders',
     globalTitle: '글로벌 AI 생태계의 축',
     globalSubcopy:
@@ -187,15 +184,13 @@ const content = {
   },
   en: {
     eyebrow: 'AI Portfolio · Strategic Focus',
-    heroTitle: 'Backing the AI revolution since day one.',
+    heroTitle: 'Betting early on the leaders of the AI era.',
     heroSubcopy:
-      "From OpenAI, Anthropic, Perplexity, xAI and Groq to Korea's AI champions — SparkLabs has been investing in the leaders of the AI era early, powered by a $50M AIM AI Fund.",
+      "From OpenAI, Anthropic, Perplexity, xAI and Groq to Korea's early-stage AI companies — SparkLabs has been investing in the leaders of the AI era early. SparkLabs Saudi Arabia runs the USD 50M AIM AI Fund jointly with the Saudi government.",
     fundTitle1: 'AIM AI Fund',
-    fundSub1: "Dedicated to Korea's AI leaders",
+    fundSub1: 'Run by SparkLabs Saudi Arabia jointly with the Saudi government',
     fundTitle2: 'Global AI Leaders',
     fundSub2: 'OpenAI · Anthropic · Perplexity · xAI · Groq',
-    fundTitle3: 'AI Bets Since',
-    fundSub3: 'Investing in AI from year one',
     globalEyebrow: 'Global AI Leaders',
     globalTitle: 'Anchors of the global AI stack',
     globalSubcopy:

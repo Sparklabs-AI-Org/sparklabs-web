@@ -50,20 +50,6 @@ export default async function AboutAdvisorsPage({
           <p className="mt-6 max-w-2xl text-lg text-white/75 leading-relaxed">
             {copy.heroSubcopy}
           </p>
-          <div className="mt-10 flex flex-wrap gap-8 text-sm">
-            <div>
-              <div className="text-4xl font-semibold">150+</div>
-              <p className="mt-1 text-white/70">{copy.stat1}</p>
-            </div>
-            <div>
-              <div className="text-4xl font-semibold">20+</div>
-              <p className="mt-1 text-white/70">{copy.stat2}</p>
-            </div>
-            <div>
-              <div className="text-4xl font-semibold">8</div>
-              <p className="mt-1 text-white/70">{copy.stat3}</p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -169,7 +155,7 @@ export default async function AboutAdvisorsPage({
         </div>
       </section>
 
-      {/* Featured global advisors (150+ network highlights) */}
+      {/* Featured global advisors (network highlights) */}
       <section className="section">
         <div className="container-narrow">
           <span className="eyebrow">{copy.featuredEyebrow}</span>
@@ -227,10 +213,7 @@ const content = {
     eyebrow: 'Advisors & LPs',
     heroTitle: '스파크랩을 받쳐주는 세계적 네트워크.',
     heroSubcopy:
-      '150명을 넘는 글로벌 어드바이저와 LP가 스파크랩의 투자 판단과 포트폴리오사의 성장을 지원합니다. 이들은 단순한 후원자가 아닌, 창업가와 직접 연결되는 멘토·고객·파트너입니다.',
-    stat1: '글로벌 어드바이저',
-    stat2: '참여 국가',
-    stat3: '엔티티 공유 자산',
+      '글로벌 어드바이저와 LP가 스파크랩의 투자 판단과 포트폴리오사의 성장을 지원합니다. 이들은 단순한 후원자가 아닌, 창업가와 직접 연결되는 멘토·고객·파트너입니다.',
     boardEyebrow: 'Board of Advisors',
     boardTitle: '스파크랩 코리아 Board of Advisors',
     boardSubcopy:
@@ -242,19 +225,16 @@ const content = {
     featuredEyebrow: 'Featured Network',
     featuredTitle: '글로벌 어드바이저 네트워크 (일부)',
     featuredSubcopy:
-      '실리콘밸리 베테랑부터 MENA 테크 리더, 아카데미아 석학까지 — 150명 이상의 스파크랩 글로벌 네트워크 중 대표 인물을 소개합니다.',
+      '실리콘밸리 베테랑부터 MENA 테크 리더, 아카데미아 석학까지 — 스파크랩 글로벌 네트워크의 대표 인물을 소개합니다.',
     ctaTitle: '스파크랩 어드바이저·LP 네트워크에 함께하시겠습니까?',
     ctaSubcopy:
-      '어드바이저·LP·파트너십 문의는 marketing@sparklabs.co.kr로 연락 바랍니다. 글로벌 창업가 생태계에 함께 기여할 동반자를 찾습니다.',
+      '어드바이저·LP·파트너십 문의는 info@sparklabs.co.kr로 연락 바랍니다. 글로벌 창업가 생태계에 함께 기여할 동반자를 찾습니다.',
   },
   en: {
     eyebrow: 'Advisors & LPs',
     heroTitle: 'A world-class network behind every founder.',
     heroSubcopy:
-      "Over 150 global advisors and LPs shape SparkLabs' investment decisions and accelerate our portfolio. These are not passive supporters — they are mentors, customers, and partners directly connected to our founders.",
-    stat1: 'Global advisors',
-    stat2: 'Countries represented',
-    stat3: 'Entities shared across',
+      "Global advisors and LPs shape SparkLabs' investment decisions and accelerate our portfolio. These are not passive supporters — they are mentors, customers, and partners directly connected to our founders.",
     boardEyebrow: 'Board of Advisors',
     boardTitle: 'SparkLabs Korea Board of Advisors',
     boardSubcopy:
@@ -266,9 +246,9 @@ const content = {
     featuredEyebrow: 'Featured Network',
     featuredTitle: 'Global advisor network (a selection)',
     featuredSubcopy:
-      'From Silicon Valley veterans to MENA tech leaders and academic luminaries — a curated view of our 150+ global advisor network.',
+      'From Silicon Valley veterans to MENA tech leaders and academic luminaries — a curated view of our global advisor network.',
     ctaTitle: 'Interested in joining our advisor or LP network?',
     ctaSubcopy:
-      'For advisor, LP, or partnership inquiries, please reach out to marketing@sparklabs.co.kr. We are always looking for partners who can contribute to the global founder ecosystem.',
+      'For advisor, LP, or partnership inquiries, please reach out to info@sparklabs.co.kr. We are always looking for partners who can contribute to the global founder ecosystem.',
   },
 } as const;
