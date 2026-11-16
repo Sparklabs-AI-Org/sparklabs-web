@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { buildPageMetadata } from '@/lib/seo';
 import type { Locale } from '@/lib/content';
 
-const SPARK_CLAW_URL = 'https://spark-claw.vercel.app';
+const SPARK_CLAW_URL = 'https://www.sparkclaw.co.kr';
 
 export async function generateMetadata({
   params,
@@ -270,13 +270,13 @@ const content = {
         title: 'Spark Claw',
         audience: 'For Solo AI Founders',
         tag: 'New',
-        body: 'AI 에이전트를 팀원처럼 활용하는 1인 창업가를 위한 프로그램. Cohort 01 사전 모집 중.',
+        body: 'AI 에이전트를 팀원처럼 활용하는 1인 및 소규모 팀 창업가를 위한 프로그램. 2기 지원서는 12월 7일(월) 오픈.',
         bullets: [
           '1억~최대 2억 원 초기 투자 (TIPS 프로그램 연계)',
-          'OpenAI · Anthropic API 크레딧',
+          'AWS · Anthropic · GCP · GitHub 크레딧',
           'AI 창업자 커뮤니티 네트워크',
         ],
-        nextIntake: 'Cohort 01 · 모집 예정',
+        nextIntake: '2기 · 12월 7일 ~ 12월 31일 접수',
         cta: 'Spark Claw 사이트로',
         href: SPARK_CLAW_URL,
       },
@@ -376,13 +376,13 @@ const content = {
         title: 'Spark Claw',
         audience: 'For Solo AI Founders',
         tag: 'New',
-        body: 'A program for solo founders who treat AI agents as teammates. Cohort 01 pre-signup is live.',
+        body: 'A program for solo founders and small teams who treat AI agents as teammates. Cohort 02 applications open Dec 7.',
         bullets: [
           'KRW 100M–200M seed investment (via TIPS program)',
-          'OpenAI & Anthropic API credits',
+          'AWS, Anthropic, GCP & GitHub credits',
           'AI-founder community & network',
         ],
-        nextIntake: 'Cohort 01 · opening soon',
+        nextIntake: 'Cohort 02 · Applications Dec 7–31',
         cta: 'Go to Spark Claw site',
         href: SPARK_CLAW_URL,
       },
