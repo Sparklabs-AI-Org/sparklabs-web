@@ -894,7 +894,7 @@ const scrapedCompanies: PortfolioCompany[] = [
   },
   {
     slug: 'vanilabrain-sellerking',
-    name: '바닐라브레인 (장사왕)',
+    name: '뭉클랩 (장사왕)',
     tagline: {
       ko: '여러 쇼핑몰의 매출·정산 데이터를 한눈에 통합 관리하는 온라인 셀러 플랫폼',
       en: 'SaaS',
