@@ -457,7 +457,7 @@ export const portfolioCompanies: PortfolioCompany[] = [
     slug: 'vanilabrain-sellerking',
     name: '뭉클랩 (장사왕)',
     tagline: { ko: `SaaS`, en: `SaaS` },
-    description: { ko: `흩어져 있는 쇼핑몰들의 매출과 정산데이터를 한곳으로 자동 통합 집계하는 솔루션 뭉클랩의 장사왕은 쇼핑몰별로 분산된 데이터를 장사왕 플랫폼에 연동하여 온라인 셀러가 한 눈에 자신의 매출 및 정산 데이터를 확인할 수 있게 합니다.`, en: `Mooklabs' King of Business, a solution that automatically integrates and aggregates sales and settlement data from scattered shopping malls into one place, links the scattered data for each shopping mall to the King of Business platform, allowing online sellers to check their sales and settlement data at a glance.` },
+    description: { ko: `흩어져 있는 쇼핑몰들의 매출과 정산데이터를 한곳으로 자동 통합 집계하는 솔루션 뭉클랩의 장사왕은 쇼핑몰별로 분산된 데이터를 장사왕 플랫폼에 연동하여 온라인 셀러가 한 눈에 자신의 매출 및 정산 데이터를 확인할 수 있게 합니다.`, en: `Moonklabs' King of Business, a solution that automatically integrates and aggregates sales and settlement data from scattered shopping malls into one place, links the scattered data for each shopping mall to the King of Business platform, allowing online sellers to check their sales and settlement data at a glance.` },
     category: 'commerce',
     logoFile: 'vanilabrain-sellerking.jpg',
   },

@@ -454,7 +454,7 @@ export const scrapedPortfolio: ScrapedPortfolioCompany[] = [
   {
     slug: "vanilabrain-sellerking",
     nameKo: "뭉클랩 (장사왕)",
-    nameEn: "Mooklabs (SELLERKING)",
+    nameEn: "Moonklabs (SELLERKING)",
     category: "E-commerce",
     descriptionKo: `뭉클랩의 장사왕은 쇼핑몰별로 분산된 데이터를 장사왕 플랫폼에 연동하여 온라인 셀러가 한 눈에 자신의 매출 및 정산 데이터를 확인할 수 있게 합니다.`,
     logoFile: "vanilabrain-sellerking.jpg",
